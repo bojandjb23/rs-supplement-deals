@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-04T09:26:22.812572",
+  "scraped_at": "2026-12-04T20:08:51.997206",
   "stores_scraped": [
     "Supplement Store",
     "GymBeam",
@@ -3453,7 +3453,7 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/swanson-indole-3-carbinol-resveratrol-60-kapsula-hormonska-ravnoteza",
-      "in_stock": true,
+      "in_stock": false,
       "date_scraped": "2026-12-04"
     },
     {
@@ -5568,7 +5568,7 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/now-foods-8-billion-acidophilus-bifidus-zdrava-crevna-flora",
-      "in_stock": true,
+      "in_stock": false,
       "date_scraped": "2026-12-04"
     },
     {
@@ -8298,7 +8298,7 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/terranova-vitamin-d3-1000-iu-k2-50-mcg-kompleks-50-kapsula",
-      "in_stock": false,
+      "in_stock": true,
       "date_scraped": "2026-12-04"
     },
     {
@@ -8872,6 +8872,21 @@
       "date_scraped": "2026-12-04"
     },
     {
+      "id": "exyu-fitness_optimum-gold-standard-2-kg",
+      "name": "Optimum Gold Standard  2 kg",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/gold-standard.webp",
+      "original_price": 15990.0,
+      "discount_price": 13500.0,
+      "discount_percent": 16,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/proteini/optimum-gold-standard-whey-protein/",
+      "in_stock": true,
+      "date_scraped": "2026-12-04"
+    },
+    {
       "id": "exyu-fitness_ostrovit-oatswhey",
       "name": "Ostrovit Oats&Whey",
       "store": "ExYu Fitness",
@@ -9198,6 +9213,21 @@
       "discount_percent": 12,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/zdravlje/suplementi-za-imunitet/nutriversum-magnesium-bisglycinate/",
+      "in_stock": true,
+      "date_scraped": "2026-12-04"
+    },
+    {
+      "id": "exyu-fitness_nutriversum-eaa-with-vitamin-b6-360-gr",
+      "name": "Nutriversum EAA With Vitamin B6, 360 gr",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/10/nutriversum-eaa-with-vitamin-b6-360-gr-5266.webp",
+      "original_price": 2420.0,
+      "discount_price": 2130.0,
+      "discount_percent": 12,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/aminokiseline/eaa-aminokiseline/nutriversum-eaa-with-vitamin-b6-360-gr/",
       "in_stock": true,
       "date_scraped": "2026-12-04"
     },
@@ -9532,21 +9562,6 @@
       "date_scraped": "2026-12-04"
     },
     {
-      "id": "exyu-fitness_optimum-gold-standard-2-kg",
-      "name": "Optimum Gold Standard  2 kg",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/gold-standard.webp",
-      "original_price": 15990.0,
-      "discount_price": 13500.0,
-      "discount_percent": 16,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/proteini/optimum-gold-standard-whey-protein/",
-      "in_stock": false,
-      "date_scraped": "2026-12-04"
-    },
-    {
       "id": "exyu-fitness_tesla-iso-zero-100",
       "name": "Tesla Iso Zero 100",
       "store": "ExYu Fitness",
@@ -9738,21 +9753,6 @@
       "discount_percent": 12,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/zdravlje/suplementi-za-hrskavicu-i-zglobove/maxler-collagen-marine-skin-care-500-ml/",
-      "in_stock": false,
-      "date_scraped": "2026-12-04"
-    },
-    {
-      "id": "exyu-fitness_nutriversum-eaa-with-vitamin-b6-360-gr",
-      "name": "Nutriversum EAA With Vitamin B6, 360 gr",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/10/nutriversum-eaa-with-vitamin-b6-360-gr-5266.webp",
-      "original_price": 2420.0,
-      "discount_price": 2130.0,
-      "discount_percent": 12,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/aminokiseline/eaa-aminokiseline/nutriversum-eaa-with-vitamin-b6-360-gr/",
       "in_stock": false,
       "date_scraped": "2026-12-04"
     },
@@ -14079,7 +14079,7 @@
   ],
   "weekly_summary": {
     "week_of": "2026-11-30",
-    "generated_at": "2026-12-04 09:26",
+    "generated_at": "2026-12-04 20:08",
     "total_products": 937,
     "total_discounted": 401,
     "avg_discount_percent": 18.1,
