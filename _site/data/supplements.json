@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-07T05:24:44.833909",
+  "scraped_at": "2026-12-07T17:59:37.930724",
   "stores_scraped": [
     "Supplement Store",
     "GymBeam",
@@ -18,8 +18,8 @@
     "X Sport"
   ],
   "stores_failed": [],
-  "total_products": 946,
-  "total_discounted": 404,
+  "total_products": 900,
+  "total_discounted": 357,
   "products": [
     {
       "id": "fitlab_zinc-bisglycinate-90cap-magnesium-i-vitamin-d3-60cap-applied-nutritiontm",
@@ -2958,7 +2958,7 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/ostrovit-msm-plus-300-g-natural-podrska-zglobovima-kozi-i-kosi",
-      "in_stock": true,
+      "in_stock": false,
       "date_scraped": "2026-12-07"
     },
     {
@@ -3168,7 +3168,7 @@
       "discount_percent": 5,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/ostrovit-mct-ulje-500-ml-natural-bolja-energija-i-podrska-metabolizmu",
-      "in_stock": true,
+      "in_stock": false,
       "date_scraped": "2026-12-07"
     },
     {
@@ -8872,21 +8872,6 @@
       "date_scraped": "2026-12-07"
     },
     {
-      "id": "exyu-fitness_optimum-gold-standard-2-kg",
-      "name": "Optimum Gold Standard  2 kg",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/gold-standard.webp",
-      "original_price": 15990.0,
-      "discount_price": 13500.0,
-      "discount_percent": 16,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/proteini/optimum-gold-standard-whey-protein/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
       "id": "exyu-fitness_ostrovit-oatswhey",
       "name": "Ostrovit Oats&Whey",
       "store": "ExYu Fitness",
@@ -9247,21 +9232,6 @@
       "date_scraped": "2026-12-07"
     },
     {
-      "id": "exyu-fitness_naughty-boy-the-driprok-127",
-      "name": "Naughty Boy The Drip(rok 1/27)",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/11/Naughty-Boy-The-Drip-75-caps-1-600x600.webp",
-      "original_price": 4200.0,
-      "discount_price": 3000.0,
-      "discount_percent": 29,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/suplementi/naughty-boy-the-drip/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
       "id": "exyu-fitness_active-pharma-magnesium-bisglicynate",
       "name": "Active Pharma Magnesium Bisglicynate",
       "store": "ExYu Fitness",
@@ -9543,6 +9513,21 @@
       "discount_percent": 10,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/kreatin/kreatini-novije-generacije/yamamoto-kre-alkalyn-performance-120kap/",
+      "in_stock": false,
+      "date_scraped": "2026-12-07"
+    },
+    {
+      "id": "exyu-fitness_optimum-gold-standard-2-kg",
+      "name": "Optimum Gold Standard  2 kg",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/gold-standard.webp",
+      "original_price": 15990.0,
+      "discount_price": 13500.0,
+      "discount_percent": 16,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/proteini/optimum-gold-standard-whey-protein/",
       "in_stock": false,
       "date_scraped": "2026-12-07"
     },
@@ -9892,6 +9877,21 @@
       "date_scraped": "2026-12-07"
     },
     {
+      "id": "exyu-fitness_naughty-boy-the-driprok-127",
+      "name": "Naughty Boy The Drip(rok 1/27)",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Kratak rok",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/11/Naughty-Boy-The-Drip-75-caps-1-600x600.webp",
+      "original_price": 4200.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/suplementi/naughty-boy-the-drip/",
+      "in_stock": false,
+      "date_scraped": "2026-12-07"
+    },
+    {
       "id": "lama_fat-burnervege-60-kapsula",
       "name": "Fat BurnerVege 60 kapsula",
       "store": "LAMA",
@@ -10147,6 +10147,21 @@
       "date_scraped": "2026-12-07"
     },
     {
+      "id": "lama_lipo-6-black-120-kapsula",
+      "name": "Lipo 6 Black 120 kapsula",
+      "store": "LAMA",
+      "store_url": "https://www.lama.rs",
+      "category": "Ostalo",
+      "image_url": "https://www.lama.rs/xl-slike/64003",
+      "original_price": 4600.0,
+      "discount_price": 3220.0,
+      "discount_percent": 30,
+      "currency": "RSD",
+      "product_url": "https://www.lama.rs/nutrex-lipo-6-black-120kapsula.html",
+      "in_stock": true,
+      "date_scraped": "2026-12-07"
+    },
+    {
       "id": "lama_gainer-pro-chocolate-sa-kreatinom-2500-g",
       "name": "Gainer Pro Chocolate (sa kreatinom) 2500 g",
       "store": "LAMA",
@@ -10383,711 +10398,6 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://www.lama.rs/olympus-pharma-prosta-gold-30tableta.html",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_kick-power-300gr",
-      "name": "KICK POWER 300GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Aminokiseline u prahu",
-      "image_url": "https://amgsport.net/wp-content/uploads/2019/01/295-1160-thickbox-copy.webp",
-      "original_price": 2750.0,
-      "discount_price": 1500.0,
-      "discount_percent": 45,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/kick-power-300gr/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_aqua-kick-electrolyte-300g",
-      "name": "AQUA KICK ELECTROLYTE 300g",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Ostrovit",
-      "image_url": "https://amgsport.net/wp-content/uploads/2025/08/50168.jpeg",
-      "original_price": 1890.0,
-      "discount_price": 1700.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/aqua-kick-electrolyte-300g/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_protein-shake-700gr",
-      "name": "PROTEIN SHAKE 700GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Ostrovit",
-      "image_url": "https://amgsport.net/wp-content/uploads/2025/05/50139.jpeg",
-      "original_price": 1990.0,
-      "discount_price": 1450.0,
-      "discount_percent": 27,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/protein-shake-700gr/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_taurine-1000mg-100c",
-      "name": "TAURINE 1000MG 100C",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Nutriversum",
-      "image_url": "https://amgsport.net/wp-content/uploads/2025/01/62214.jpeg",
-      "original_price": 2100.0,
-      "discount_price": 1500.0,
-      "discount_percent": 29,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/taurine-1000mg-100c/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_advanced-whey-protein-900gr",
-      "name": "ADVANCED WHEY PROTEIN 900GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Naughty Boy",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/10/ADVANCED-WHEY-900g-CHOCOLATE-BROWNIE.jpg",
-      "original_price": 4200.0,
-      "discount_price": 4000.0,
-      "discount_percent": 5,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/advanced-whey-protein-900gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_advanced-whey-protein-2kg",
-      "name": "ADVANCED WHEY PROTEIN 2KG",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Naughty Boy",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/10/Advanced-whey-2010g-chocolate-brownie.jpg",
-      "original_price": 7800.0,
-      "discount_price": 7400.0,
-      "discount_percent": 5,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/advanced-whey-protein-2kg/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_oneraw-glutamine-400g",
-      "name": "OneRaw Glutamine 400g",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Aminokiseline u prahu",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/08/65005.jpeg",
-      "original_price": 3250.0,
-      "discount_price": 2300.0,
-      "discount_percent": 29,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/oneraw-glutamine-400g/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_moonstruck-zerro-ii-aka-lunatico-540g",
-      "name": "MoonsTruck Zerro II AKA Lunatico 540g",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "No reaktori",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/08/65001.jpeg",
-      "original_price": 4950.0,
-      "discount_price": 3800.0,
-      "discount_percent": 23,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/moonstruck-zerro-ii-aka-lunatico-540g/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_caretaker-map-master-amino-pattern-420g",
-      "name": "CareTaker M.A.P. – Master Amino Pattern 420g",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Aminokiseline u prahu",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/08/65007.jpeg",
-      "original_price": 4450.0,
-      "discount_price": 2600.0,
-      "discount_percent": 42,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/caretaker-m-a-p-master-amino-pattern-420g/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_tesla-charger-100-227kg",
-      "name": "TESLA CHARGER 100 2.27KG",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Proteini",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/9.jpg",
-      "original_price": 6700.0,
-      "discount_price": 5900.0,
-      "discount_percent": 12,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/tesla-whey-charger-protein-100-2-27kg/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_micellar-casein",
-      "name": "MICELLAR CASEIN",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "BioTech",
-      "image_url": "https://amgsport.net/wp-content/uploads/2023/09/micellar_casein_910_g_cokolada_0.jpg",
-      "original_price": 3560.0,
-      "discount_price": 3250.0,
-      "discount_percent": 9,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/micellar-casein/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_bcaadvanced-power-450gr",
-      "name": "BCAAdvanced POWER 450GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Aminokiseline u prahu",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/50097.jpg",
-      "original_price": 2750.0,
-      "discount_price": 2400.0,
-      "discount_percent": 13,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/bcaadvanced-power-450gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_iso-zero-100-1kg",
-      "name": "ISO ZERO 100 1kg",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Proteini",
-      "image_url": "https://amgsport.net/wp-content/uploads/2023/06/TESLA_ISO_ZERO-Choco_1kg_doy_bag-isolated.jpg",
-      "original_price": 3900.0,
-      "discount_price": 3400.0,
-      "discount_percent": 13,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/iso-zero-100-1kg/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_magic-shape-120c",
-      "name": "MAGIC SHAPE 120C",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Nutriversum",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/62054.jpg",
-      "original_price": 2890.0,
-      "discount_price": 2690.0,
-      "discount_percent": 7,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/magic-shape-120c/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_ashwgandha-ksm-66-vege",
-      "name": "ASHWGANDHA KSM-66 VEGE",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Ostrovit",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/50090.jpg",
-      "original_price": 3100.0,
-      "discount_price": 2600.0,
-      "discount_percent": 16,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/ashwgandha-ksm-66-vege/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_creatine-monohydrate-250g",
-      "name": "CREATINE MONOHYDRATE 250G.",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Applied Nutrition",
-      "image_url": "https://amgsport.net/wp-content/uploads/2022/06/creatine_monohydrate_250g.jpg",
-      "original_price": 2850.0,
-      "discount_price": 2150.0,
-      "discount_percent": 25,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/creatine-monohydrate-250g/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_creatine-monohydrate-supreme-pure-300gr",
-      "name": "CREATINE MONOHYDRATE Supreme Pure 300GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Kreatini",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/1543252.jpg",
-      "original_price": 2400.0,
-      "discount_price": 1900.0,
-      "discount_percent": 21,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/creatine-monohydrate-supreme-pure-300gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_creatine-monohydrate-supreme-pure-500gr",
-      "name": "CREATINE MONOHYDRATE Supreme Pure 500GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Kreatini",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/58e752ff28.jpg",
-      "original_price": 3300.0,
-      "discount_price": 2700.0,
-      "discount_percent": 18,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/creatine-monohydrate-supreme-pure-500gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_collagen-vitamin-c-400gr",
-      "name": "COLLAGEN + VITAMIN C 400GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Ostrovit",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/50035.jpg",
-      "original_price": 3100.0,
-      "discount_price": 2600.0,
-      "discount_percent": 16,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/collagen-vitamin-c-400gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_whey-protein-ostrovit-700gr",
-      "name": "WHEY PROTEIN OstroVit 700gr",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Ostrovit",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/50044.jpg",
-      "original_price": 2450.0,
-      "discount_price": 2000.0,
-      "discount_percent": 18,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/whey-protein-ostrovit-700gr/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_collagen-vitamin-c-200gr",
-      "name": "COLLAGEN + VITAMIN C 200GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Ostrovit",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/50039.jpg",
-      "original_price": 1850.0,
-      "discount_price": 1500.0,
-      "discount_percent": 19,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/collagen-vitamin-c-200gr/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_creatine-pure-500gr",
-      "name": "CREATINE PURE 500GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Kreatini",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/creatine_500_g_sajt.jpg",
-      "original_price": 2900.0,
-      "discount_price": 2350.0,
-      "discount_percent": 19,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/creatine-pure-500gr/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_vegan-protein-2kg",
-      "name": "VEGAN PROTEIN 2KG",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "BioTech",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/bus_vegan_lesnik_2kg.jpg",
-      "original_price": 6600.0,
-      "discount_price": 5990.0,
-      "discount_percent": 9,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/vegan-protein-2kg/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_beta-alanin-300gr",
-      "name": "BETA ALANIN 300GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Aminokiseline u prahu",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/beta_alanine_300g_copy.jpg",
-      "original_price": 2900.0,
-      "discount_price": 2500.0,
-      "discount_percent": 14,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/beta-alanin-300gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_krealka-max-120c",
-      "name": "KREALKA MAX 120C.",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Kreatini",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/krealka_max_1_161323-1.jpg-1.jpg",
-      "original_price": 2700.0,
-      "discount_price": 2600.0,
-      "discount_percent": 4,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/krealka-max-120c/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_vegan-protein-500gr",
-      "name": "VEGAN PROTEIN 500GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "BioTech",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/veganprotein_500g_bal.jpg",
-      "original_price": 2100.0,
-      "discount_price": 1890.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/vegan-protein-500gr-2/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_hyper-mass-4kg",
-      "name": "HYPER MASS 4KG",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "BioTech",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/images_szenhidrat_komplex_hyper_mass_hypermass_chocolate_4000g_8l.jpg",
-      "original_price": 6250.0,
-      "discount_price": 5950.0,
-      "discount_percent": 5,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/hyper-mass-4kg/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_hyper-mass-1kg",
-      "name": "HYPER MASS 1KG",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "BioTech",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/bus_hyper_mass_1_kg_1.jpg",
-      "original_price": 2150.0,
-      "discount_price": 1950.0,
-      "discount_percent": 9,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/hyper-mass-1kg-2/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_100-creatine-monohydrate-300gr",
-      "name": "100% CREATINE MONOHYDRATE 300GR.",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "BioTech",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/images_kreatinok_100_crea_monohyd_100creatinemonohydrate_300g_1l.jpg",
-      "original_price": 2550.0,
-      "discount_price": 2350.0,
-      "discount_percent": 8,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/100-creatine-monohydrate-300gr-2/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_purepro-bcaa-flow-211",
-      "name": "PUREPRO BCAA FLOW 2:1:1",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Aminokiseline u prahu",
-      "image_url": "https://amgsport.net/wp-content/uploads/2019/08/62008-1.webp",
-      "original_price": 2690.0,
-      "discount_price": 2350.0,
-      "discount_percent": 13,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/purepro-bcaa-flow-211/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_black-blood",
-      "name": "BLACK BLOOD",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "BioTech",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/03/blackbloodcaf_300g_bluegrape_1l.jpg",
-      "original_price": 3990.0,
-      "discount_price": 3590.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/black-blood/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_power-protein-4kg",
-      "name": "POWER PROTEIN 4KG",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "BioTech",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/images_protein_power_proteinpower_4000g.jpg",
-      "original_price": 6990.0,
-      "discount_price": 6150.0,
-      "discount_percent": 12,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/power-protein-4kg/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_whey-sport-protein-4kg",
-      "name": "WHEY SPORT PROTEIN 4KG",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Blastex",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/fotop152_643.png",
-      "original_price": 8800.0,
-      "discount_price": 7900.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/whey-sport-protein-4kg/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_whey-sport-protein-2kg",
-      "name": "WHEY SPORT PROTEIN 2KG",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Blastex",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/fotop148_687.png",
-      "original_price": 5900.0,
-      "discount_price": 5200.0,
-      "discount_percent": 12,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/whey-sport-protein-2kg/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_whey-sport-protein-700gr",
-      "name": "WHEY SPORT PROTEIN 700GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Blastex",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/fotop147_359.png",
-      "original_price": 2650.0,
-      "discount_price": 2200.0,
-      "discount_percent": 17,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/whey-sport-protein-700gr/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_anticatabolic-pak-500gr",
-      "name": "ANTICATABOLIC PAK 500gr",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "6PAK Nutrition",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/anti-catabolic-2.jpg",
-      "original_price": 3290.0,
-      "discount_price": 2750.0,
-      "discount_percent": 16,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/anticatabolic-pak-500gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_pure-pwo-210gr",
-      "name": "PURE PWO 210GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "No reaktori",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/03/62019.jpg",
-      "original_price": 2890.0,
-      "discount_price": 2600.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/pure-pwo-210gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_pure-glutamine-500gr",
-      "name": "PURE GLUTAMINE 500GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Aminokiseline u prahu",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/62015.jpg",
-      "original_price": 2490.0,
-      "discount_price": 2250.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/pure-glutamine-500gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_creatine-monohydrate-powder-500gr",
-      "name": "CREATINE MONOHYDRATE POWDER 500GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Amix Nutrition",
-      "image_url": "https://amgsport.net/wp-content/uploads/2016/08/Creatine-Monohydrate-Powder-300gr-1-copy.webp",
-      "original_price": 3700.0,
-      "discount_price": 3200.0,
-      "discount_percent": 14,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/creatine-monohydrate-powder-500gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_creatine-monohydrate-300gr",
-      "name": "Creatine Monohydrate 300gr",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Kreatini",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/Creatine-Monohydrate-300gr.jpg",
-      "original_price": 3700.0,
-      "discount_price": 2200.0,
-      "discount_percent": 41,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/creatine-monohydrate-300gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_creatine-monohydrate-1kg",
-      "name": "Creatine Monohydrate 1kg",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Kreatini",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/Creatine-Monohydrate.jpg",
-      "original_price": 8900.0,
-      "discount_price": 5800.0,
-      "discount_percent": 35,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/creatine-monohydrate-1kg/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_bcaa-12000-457gr",
-      "name": "BCAA 12,000 457gr",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Aminokiseline u prahu",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/BCAA-12000.jpg",
-      "original_price": 4650.0,
-      "discount_price": 4250.0,
-      "discount_percent": 9,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/bcaa-12000-457gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_creatine-monohydrate-800-gr",
-      "name": "Creatine Monohydrate 800 gr",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Kreatini",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/creatine-monohydrate-800-g.jpg",
-      "original_price": 4700.0,
-      "discount_price": 4500.0,
-      "discount_percent": 4,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/creatine-monohydrate-powder-800-gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_crea-pure-400gr",
-      "name": "CREA PURE 400GR",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Extrifit Sports Nutrition",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/2840.png",
-      "original_price": 3100.0,
-      "discount_price": 2750.0,
-      "discount_percent": 11,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/crea-pure/",
-      "in_stock": false,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_enox-shock",
-      "name": "E.Nox Shock",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Extrifit Sports Nutrition",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/03/EXT-7-768x768-1.jpg",
-      "original_price": 4600.0,
-      "discount_price": 4100.0,
-      "discount_percent": 11,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/e-nox-shock/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_creatine-monohydrate-powder-300gr",
-      "name": "Creatine Monohydrate Powder 300gr",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Amix Nutrition",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/Creatine-Monohydrate-Powder-300gr.jpg",
-      "original_price": 2500.0,
-      "discount_price": 2300.0,
-      "discount_percent": 8,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/creatine-monohydrate-powder-300gr/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "id": "amg-sport_creatine-monohydrate-powder-1kg",
-      "name": "Creatine Monohydrate Powder 1kg",
-      "store": "AMG Sport",
-      "store_url": "https://amgsport.net",
-      "category": "Amix Nutrition",
-      "image_url": "https://amgsport.net/wp-content/uploads/2024/05/Creatine-Monohydrate-Powder.jpg",
-      "original_price": 6300.0,
-      "discount_price": 5700.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://amgsport.net/prodavnica/creatine-monohydrate-powder-1kg/",
       "in_stock": true,
       "date_scraped": "2026-12-07"
     },
@@ -13867,21 +13177,6 @@
       "date_scraped": "2026-12-07"
     },
     {
-      "id": "spartan-shop_basic-supplements-acetyl-l-carnitine-pro-150-vegan-capsule",
-      "name": "Basic Supplements ACETYL L-CARNITINE PRO / 150 VEGAN CAPSULE",
-      "store": "Spartan Shop",
-      "store_url": "https://suplementi-spartanshop.rs",
-      "category": "Sagorevaci Masti",
-      "image_url": "https://suplementi-spartanshop.rs/wp-content/uploads/2023/11/Basic-Supplements-ACETYL-L-CARNITINE-PRO-150-VEGAN-CAPSULE-300x300.jpg",
-      "original_price": 2750.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-acetyl-l-carnitine-pro-150-vegan-capsule/",
-      "in_stock": true,
-      "date_scraped": "2026-12-07"
-    },
-    {
       "id": "spartan-shop_basic-supplements-tribulus-pro-60-vegan-capsules",
       "name": "Basic Supplements TRIBULUS PRO / 60 VEGAN CAPSULES",
       "store": "Spartan Shop",
@@ -14032,6 +13327,21 @@
       "date_scraped": "2026-12-07"
     },
     {
+      "id": "spartan-shop_dy-muska-trenerka",
+      "name": "DY muška trenerka",
+      "store": "Spartan Shop",
+      "store_url": "https://suplementi-spartanshop.rs",
+      "category": "Fitnes Oprema",
+      "image_url": "https://suplementi-spartanshop.rs/wp-content/uploads/2023/05/muska-trenerka-300x300.jpg",
+      "original_price": 5190.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-muska-trenerka/",
+      "in_stock": true,
+      "date_scraped": "2026-12-07"
+    },
+    {
       "id": "x-sport_ultimate-nutrition-creatine-monohydrate-300g",
       "name": "Ultimate Nutrition Creatine Monohydrate (300g)",
       "store": "X Sport",
@@ -14163,7 +13473,7 @@
       "discount_percent": 12,
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/yea-protein-500g",
-      "in_stock": true,
+      "in_stock": false,
       "date_scraped": "2026-12-07"
     },
     {
@@ -14214,10 +13524,10 @@
   ],
   "weekly_summary": {
     "week_of": "2026-12-07",
-    "generated_at": "2026-12-07 05:24",
-    "total_products": 946,
-    "total_discounted": 404,
-    "avg_discount_percent": 18.2,
+    "generated_at": "2026-12-07 17:59",
+    "total_products": 900,
+    "total_discounted": 357,
+    "avg_discount_percent": 18.6,
     "top_discounts": [
       {
         "id": "lama_fat-burnervege-60-kapsula",
@@ -14490,21 +13800,6 @@
         "date_scraped": "2026-12-07"
       },
       {
-        "id": "amg-sport_kick-power-300gr",
-        "name": "KICK POWER 300GR",
-        "store": "AMG Sport",
-        "store_url": "https://amgsport.net",
-        "category": "Aminokiseline u prahu",
-        "image_url": "https://amgsport.net/wp-content/uploads/2019/01/295-1160-thickbox-copy.webp",
-        "original_price": 2750.0,
-        "discount_price": 1500.0,
-        "discount_percent": 45,
-        "currency": "RSD",
-        "product_url": "https://amgsport.net/prodavnica/kick-power-300gr/",
-        "in_stock": false,
-        "date_scraped": "2026-12-07"
-      },
-      {
         "id": "dobrobit_maxler-max-motion-izotonicni-napitak-sa-vitaminima-i-mineralima-visnja-500g",
         "name": "Maxler Max Motion – Izotonični Napitak Sa Vitaminima i Mineralima - Višnja / 500g",
         "store": "Dobrobit",
@@ -14516,6 +13811,21 @@
         "discount_percent": 43,
         "currency": "RSD",
         "product_url": "https://dobrobit.rs/products/maxler-max-motion-izotonicni-napitak-sa-vitaminima-i-mineralima",
+        "in_stock": true,
+        "date_scraped": "2026-12-07"
+      },
+      {
+        "id": "titaniumsport_creatine-monohydrate-300gr",
+        "name": "Creatine Monohydrate, 300gr",
+        "store": "TitaniumSport",
+        "store_url": "https://www.titaniumsport.rs",
+        "category": "Akcije",
+        "image_url": "https://www.titaniumsport.rs/wp-content/uploads/2019/03/221-300x300.jpg",
+        "original_price": 3800.0,
+        "discount_price": 2250.0,
+        "discount_percent": 41,
+        "currency": "RSD",
+        "product_url": "https://www.titaniumsport.rs/proizvod/creatine-monohydrate-300gr/",
         "in_stock": true,
         "date_scraped": "2026-12-07"
       }
@@ -14542,19 +13852,14 @@
         "avg_discount": 10.4
       },
       "ExYu Fitness": {
-        "count": 75,
+        "count": 74,
         "store_url": "https://www.exyu-fitness.rs",
-        "avg_discount": 15.6
+        "avg_discount": 15.4
       },
       "LAMA": {
-        "count": 27,
+        "count": 28,
         "store_url": "https://www.lama.rs",
-        "avg_discount": 38.9
-      },
-      "AMG Sport": {
-        "count": 47,
-        "store_url": "https://amgsport.net",
-        "avg_discount": 15.6
+        "avg_discount": 38.6
       },
       "Ogistra Nutrition": {
         "count": 32,
@@ -14586,8 +13891,8 @@
         "avg_discount": 15.2
       },
       "Proteini": {
-        "count": 8,
-        "avg_discount": 16.4
+        "count": 6,
+        "avg_discount": 17.7
       },
       "Asvaganda": {
         "count": 1,
@@ -14702,60 +14007,12 @@
         "avg_discount": 22.0
       },
       "Rasprodaja": {
-        "count": 75,
-        "avg_discount": 15.6
+        "count": 74,
+        "avg_discount": 15.4
       },
       "Ostalo": {
-        "count": 59,
-        "avg_discount": 39.3
-      },
-      "Aminokiseline u prahu": {
-        "count": 8,
-        "avg_discount": 21.9
-      },
-      "Ostrovit": {
-        "count": 6,
-        "avg_discount": 17.7
-      },
-      "Nutriversum": {
-        "count": 2,
-        "avg_discount": 18.0
-      },
-      "Naughty Boy": {
-        "count": 2,
-        "avg_discount": 5.0
-      },
-      "No reaktori": {
-        "count": 2,
-        "avg_discount": 16.5
-      },
-      "BioTech": {
-        "count": 8,
-        "avg_discount": 9.0
-      },
-      "Applied Nutrition": {
-        "count": 1,
-        "avg_discount": 25.0
-      },
-      "Kreatini": {
-        "count": 7,
-        "avg_discount": 20.3
-      },
-      "Blastex": {
-        "count": 3,
-        "avg_discount": 13.0
-      },
-      "6PAK Nutrition": {
-        "count": 1,
-        "avg_discount": 16.0
-      },
-      "Amix Nutrition": {
-        "count": 3,
-        "avg_discount": 10.7
-      },
-      "Extrifit Sports Nutrition": {
-        "count": 2,
-        "avg_discount": 11.0
+        "count": 60,
+        "avg_discount": 39.1
       },
       "Kreatin": {
         "count": 2,
@@ -14815,22 +14072,22 @@
       "status": "ok"
     },
     "ExYu Fitness": {
-      "total": 84,
-      "with_prices": 84,
-      "with_discounts": 84,
+      "total": 83,
+      "with_prices": 83,
+      "with_discounts": 82,
       "status": "ok"
     },
     "LAMA": {
-      "total": 33,
-      "with_prices": 33,
-      "with_discounts": 27,
+      "total": 34,
+      "with_prices": 34,
+      "with_discounts": 28,
       "status": "ok"
     },
     "AMG Sport": {
-      "total": 47,
-      "with_prices": 47,
-      "with_discounts": 47,
-      "status": "ok"
+      "total": 0,
+      "with_prices": 0,
+      "with_discounts": 0,
+      "status": "warn:no_products"
     },
     "Ogistra Nutrition": {
       "total": 32,
