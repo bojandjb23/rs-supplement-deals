@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T03:08:39.970359",
+  "scraped_at": "2026-12-09T19:47:55.142230",
   "stores_scraped": [
     "Supplement Store",
     "GymBeam",
@@ -18,8 +18,8 @@
     "X Sport"
   ],
   "stores_failed": [],
-  "total_products": 867,
-  "total_discounted": 330,
+  "total_products": 866,
+  "total_discounted": 329,
   "products": [
     {
       "id": "fitlab_zinc-bisglycinate-90cap-magnesium-i-vitamin-d3-60cap-applied-nutritiontm",
@@ -2407,6 +2407,21 @@
       "date_scraped": "2026-12-09"
     },
     {
+      "id": "dobrobit_now-foods-metil-folat-1000-mcg-aktivni-oblik-folata-za-optimalno-zdravlje",
+      "name": "NOW Foods Metil Folat 1,000 mcg – Aktivni Oblik Folata Za Optimalno Zdravlje",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Vitamini",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-methyl-folate-1000-mcg-90-tableta.png?v=1731749552",
+      "original_price": 3350.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-metil-folat-1-000-mcg-aktivni-oblik-folata-za-optimalno-zdravlje",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
       "id": "dobrobit_now-foods-omega-3-riblje-ulje-1000-mg-srce-mozak-i-zdravlje-zglobova-100",
       "name": "NOW Foods Omega-3 Riblje Ulje 1,000 mg – Srce, Mozak i Zdravlje Zglobova - 100",
       "store": "Dobrobit",
@@ -2707,36 +2722,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_now-foods-cink-50-mg-podrska-imunitetu-i-zdravlju-celija-100",
-      "name": "NOW Foods Cink 50 mg– Podrška Imunitetu i Zdravlju Ćelija - 100",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Cink",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-zinc-50-mg-100-tableta.png?v=1730903518",
-      "original_price": 1150.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-cink-50-mg-podrska-imunitetu-i-zdravlju-celija",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "dobrobit_now-foods-cink-50-mg-podrska-imunitetu-i-zdravlju-celija-250",
-      "name": "NOW Foods Cink 50 mg– Podrška Imunitetu i Zdravlju Ćelija - 250",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Cink",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-zinc-50-mg-250-tableta.png?v=1730903518",
-      "original_price": 2350.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-cink-50-mg-podrska-imunitetu-i-zdravlju-celija",
-      "in_stock": false,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_qnt-creatine-monohydrate-cisti-kreatin-za-snagu-i-izdrzljivost-800g",
       "name": "QNT Creatine Monohydrate – Čisti Kreatin za Snagu i Izdržljivost - 800g",
       "store": "Dobrobit",
@@ -2764,6 +2749,36 @@
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/qnt-creatine-monohydrate-cisti-kreatin-za-snagu-i-izdrzljivost",
       "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_now-foods-cink-50-mg-podrska-imunitetu-i-zdravlju-celija-100",
+      "name": "NOW Foods Cink 50 mg– Podrška Imunitetu i Zdravlju Ćelija - 100",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Cink",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-zinc-50-mg-100-tableta.png?v=1730903518",
+      "original_price": 1150.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-cink-50-mg-podrska-imunitetu-i-zdravlju-celija",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_now-foods-cink-50-mg-podrska-imunitetu-i-zdravlju-celija-250",
+      "name": "NOW Foods Cink 50 mg– Podrška Imunitetu i Zdravlju Ćelija - 250",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Cink",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-zinc-50-mg-250-tableta.png?v=1730903518",
+      "original_price": 2350.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-cink-50-mg-podrska-imunitetu-i-zdravlju-celija",
+      "in_stock": false,
       "date_scraped": "2026-12-09"
     },
     {
@@ -2823,6 +2838,51 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/ostrovit-astaxanthin-forte-snazan-antioksidans-90-kapsula",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_now-foods-melatonin-3-mg-prirodna-podrska-za-zdrav-san-60",
+      "name": "NOW Foods Melatonin 3 mg – Prirodna Podrška za Zdrav San - 60",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Melatonin",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-melatonin-3-mg-60-kapsula.png?v=1731187073",
+      "original_price": 1590.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-melatonin-3-mg-prirodna-podrska-za-zdrav-san",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_now-foods-melatonin-3-mg-prirodna-podrska-za-zdrav-san-180",
+      "name": "NOW Foods Melatonin 3 mg – Prirodna Podrška za Zdrav San - 180",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Melatonin",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-melatonin-3-mg-60-kapsula.png?v=1731187073",
+      "original_price": 2650.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-melatonin-3-mg-prirodna-podrska-za-zdrav-san",
+      "in_stock": false,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_ostrovit-magnezijum-citrat-200-g-natural-podrska-misicima-i-nervnom-sistemu",
+      "name": "OstroVit Magnezijum Citrat 200 g Natural – Podrška Mišićima i Nervnom Sistemu",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Magnezijum",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-magnezijum-citrat-200g.webp?v=1750935211",
+      "original_price": 1890.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/ostrovit-magnezijum-citrat-400-mg-b6-energija-i-podrska-nervnom-sistemu-1",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -2887,36 +2947,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_now-foods-melatonin-3-mg-prirodna-podrska-za-zdrav-san-60",
-      "name": "NOW Foods Melatonin 3 mg – Prirodna Podrška za Zdrav San - 60",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Melatonin",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-melatonin-3-mg-60-kapsula.png?v=1731187073",
-      "original_price": 1590.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-melatonin-3-mg-prirodna-podrska-za-zdrav-san",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "dobrobit_now-foods-melatonin-3-mg-prirodna-podrska-za-zdrav-san-180",
-      "name": "NOW Foods Melatonin 3 mg – Prirodna Podrška za Zdrav San - 180",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Melatonin",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-melatonin-3-mg-60-kapsula.png?v=1731187073",
-      "original_price": 2650.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-melatonin-3-mg-prirodna-podrska-za-zdrav-san",
-      "in_stock": false,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_bioactive-magnezijum-bisglicinat-no1-visokoapsorbujuci-magnezijum",
       "name": "BioActive Magnezijum Bisglicinat No1 – Visokoapsorbujući Magnezijum",
       "store": "Dobrobit",
@@ -2928,21 +2958,6 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/biovital-bioactive-magnezijum-bisglicinat-200-mg",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "dobrobit_ostrovit-magnezijum-citrat-200-g-natural-podrska-misicima-i-nervnom-sistemu",
-      "name": "OstroVit Magnezijum Citrat 200 g Natural – Podrška Mišićima i Nervnom Sistemu",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Magnezijum",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-magnezijum-citrat-200g.webp?v=1750935211",
-      "original_price": 1890.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/ostrovit-magnezijum-citrat-400-mg-b6-energija-i-podrska-nervnom-sistemu-1",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -3019,21 +3034,6 @@
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/now-foods-b-50-kompleks-podrska-energiji-i-nervnom-sistemu",
       "in_stock": false,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "dobrobit_now-foods-metil-folat-1000-mcg-aktivni-oblik-folata-za-optimalno-zdravlje",
-      "name": "NOW Foods Metil Folat 1,000 mcg – Aktivni Oblik Folata Za Optimalno Zdravlje",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Vitamini",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-methyl-folate-1000-mcg-90-tableta.png?v=1731749552",
-      "original_price": 3350.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-metil-folat-1-000-mcg-aktivni-oblik-folata-za-optimalno-zdravlje",
-      "in_stock": true,
       "date_scraped": "2026-12-09"
     },
     {
@@ -3172,21 +3172,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_haya-labs-acetyl-l-karnitin-1000-mg-povecanje-energije-i-sagorevanje-masti",
-      "name": "Haya Labs Acetyl L-Karnitin 1000 mg – Povećanje energije i sagorevanje masti",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "L-karnitin",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/HAYA_ACETYL-L-CARNITINE-_1000MG_100CAPS.jpg?v=1738580556",
-      "original_price": 2890.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/haya-labs-acetyl-l-karnitin-1000-mg-povecanje-energije-i-sagorevanje-masti",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_now-foods-mk-7-vitamin-k-2-podrska-za-kosti-i-srce-100-mcg-60",
       "name": "NOW Foods MK-7 Vitamin K-2 – Podrška za Kosti i Srce, 100 mcg - 60",
       "store": "Dobrobit",
@@ -3217,17 +3202,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_swanson-asvaganda-450-mg-100-kapsula-smanjuje-stres-povecava-energiju",
-      "name": "Swanson Ašvaganda 450 mg, 100 kapsula – Smanjuje Stres, Povećava Energiju",
+      "id": "dobrobit_haya-labs-acetyl-l-karnitin-1000-mg-povecanje-energije-i-sagorevanje-masti",
+      "name": "Haya Labs Acetyl L-Karnitin 1000 mg – Povećanje energije i sagorevanje masti",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Ašvaganda",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/swanson-ashwagandha-900-mg-100-kapsula.jpg?v=1732772730",
-      "original_price": 2190.0,
-      "discount_price": 1970.0,
-      "discount_percent": 10,
+      "category": "L-karnitin",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/HAYA_ACETYL-L-CARNITINE-_1000MG_100CAPS.jpg?v=1738580556",
+      "original_price": 2890.0,
+      "discount_price": null,
+      "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/swanson-full-spectrum-ashwagandha-900-mg-100-kapsula-podrska-stresu-i-energiji",
+      "product_url": "https://dobrobit.rs/products/haya-labs-acetyl-l-karnitin-1000-mg-povecanje-energije-i-sagorevanje-masti",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -3243,6 +3228,21 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/ostrovit-ubichinon-q10-vege-60-kapsula-prirodna-energija-i-podrska-za-zdravlje",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_swanson-asvaganda-450-mg-100-kapsula-smanjuje-stres-povecava-energiju",
+      "name": "Swanson Ašvaganda 450 mg, 100 kapsula – Smanjuje Stres, Povećava Energiju",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Ašvaganda",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/swanson-ashwagandha-900-mg-100-kapsula.jpg?v=1732772730",
+      "original_price": 2190.0,
+      "discount_price": 1970.0,
+      "discount_percent": 10,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/swanson-full-spectrum-ashwagandha-900-mg-100-kapsula-podrska-stresu-i-energiji",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -3442,21 +3442,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_qnt-kolagen-u-prahu-390-g-za-kozu-kosu-nokte-i-zglobove",
-      "name": "QNT Kolagen u Prahu, 390 g – Za Kožu, Kosu, Nokte i Zglobove",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Kolagen",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/qnt-collagen-powder-390g-mango-pakovanje.webp?v=1741810946",
-      "original_price": 2900.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/qnt-collagen-powder-390-g-za-kozu-kosu-nokte-i-zglobove",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_6pak-creatine-monohydrate-snaga-i-energija-300g",
       "name": "6PAK Creatine Monohydrate – Snaga i Energija - 300g",
       "store": "Dobrobit",
@@ -3483,6 +3468,21 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/6pak-creatine-monohydrate-300g-snaga-i-energija",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_qnt-kolagen-u-prahu-390-g-za-kozu-kosu-nokte-i-zglobove",
+      "name": "QNT Kolagen u Prahu, 390 g – Za Kožu, Kosu, Nokte i Zglobove",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Kolagen",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/qnt-collagen-powder-390g-mango-pakovanje.webp?v=1741810946",
+      "original_price": 2900.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/qnt-collagen-powder-390-g-za-kozu-kosu-nokte-i-zglobove",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -3607,36 +3607,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_now-foods-vitamin-b-12-1000-mcg-energija-i-metabolizam-100",
-      "name": "NOW Foods Vitamin B-12 1000 mcg – Energija i Metabolizam - 100",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-vitamin-b-12-1000-mcg-lozenges-100-tableta.png?v=1731680838",
-      "original_price": 1550.0,
-      "discount_price": 1460.0,
-      "discount_percent": 6,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-vitamin-b-12-1000-mcg-energija-i-metabolizam",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "dobrobit_now-foods-vitamin-b-12-1000-mcg-energija-i-metabolizam-250",
-      "name": "NOW Foods Vitamin B-12 1000 mcg – Energija i Metabolizam - 250",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-vitamin-b-12-1000-mcg-lozenges-250-tableta.png?v=1731680837",
-      "original_price": 2890.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-vitamin-b-12-1000-mcg-energija-i-metabolizam",
-      "in_stock": false,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_solgar-ester-c-plus-vitamin-c-500-mg-podrska-imunitetu-i-brza-apsorpcija-vitamina-c-100",
       "name": "Solgar Ester-C Plus, Vitamin C, 500 mg – Podrška Imunitetu i Brza Apsorpcija Vitamina C - 100",
       "store": "Dobrobit",
@@ -3679,6 +3649,36 @@
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/solgar-ester-c-plus®-vitamin-c-500-mg-podrska-imunitetu-i-brza-apsorpcija-vitamina-c",
       "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_now-foods-vitamin-b-12-1000-mcg-energija-i-metabolizam-100",
+      "name": "NOW Foods Vitamin B-12 1000 mcg – Energija i Metabolizam - 100",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-vitamin-b-12-1000-mcg-lozenges-100-tableta.png?v=1731680838",
+      "original_price": 1550.0,
+      "discount_price": 1460.0,
+      "discount_percent": 6,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-vitamin-b-12-1000-mcg-energija-i-metabolizam",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_now-foods-vitamin-b-12-1000-mcg-energija-i-metabolizam-250",
+      "name": "NOW Foods Vitamin B-12 1000 mcg – Energija i Metabolizam - 250",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-vitamin-b-12-1000-mcg-lozenges-250-tableta.png?v=1731680837",
+      "original_price": 2890.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-vitamin-b-12-1000-mcg-energija-i-metabolizam",
+      "in_stock": false,
       "date_scraped": "2026-12-09"
     },
     {
@@ -3903,7 +3903,7 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/haya-labs-n-acetyl-l-cysteine-600mg-snazan-antioksidans-i-podrska-imunitetu",
-      "in_stock": true,
+      "in_stock": false,
       "date_scraped": "2026-12-09"
     },
     {
@@ -4762,21 +4762,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_kaltex-probiotic-forte-30-milijardi-cfu-za-brzu-obnovu-creva-i-imunitet",
-      "name": "Kaltex PROBIOTIC Forte: 30 Milijardi CFU za Brzu Obnovu Creva i Imunitet",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Probiotici",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/probiotic-forte-prebiotic.webp?v=1764106690",
-      "original_price": 900.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/kaltex-probiotic-forte-30-milijardi-cfu",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_ostrovit-magnezijum-kreatin-monohidrat-500g-za-maksimalnu-snagu-i-energiju",
       "name": "OstroVit Magnezijum & Kreatin Monohidrat 500g - Za maksimalnu snagu i energiju",
       "store": "Dobrobit",
@@ -4788,6 +4773,21 @@
       "discount_percent": 10,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/ostrovit-magnezijum-kreatin-monohidrat-500g",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_kaltex-probiotic-forte-30-milijardi-cfu-za-brzu-obnovu-creva-i-imunitet",
+      "name": "Kaltex PROBIOTIC Forte: 30 Milijardi CFU za Brzu Obnovu Creva i Imunitet",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Probiotici",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/probiotic-forte-prebiotic.webp?v=1764106690",
+      "original_price": 900.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/kaltex-probiotic-forte-30-milijardi-cfu",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -4837,21 +4837,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_sagas-rc-15-mg-citrate-bisglycinate-magnezijum-za-energiju-i-zdravlje-misica",
-      "name": "Sagas Rc 15 Mg Citrate & Bisglycinate – Magnezijum za Energiju i Zdravlje Mišića",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Magnezijum",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/sagas-rc-15-mg-citrate-bisglycinate-768x733.png?v=1739787795",
-      "original_price": 2200.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/sagas-rc-15-mg-citrate-bisglycinate-magnezijum-za-energiju-i-zdravlje-misica",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_kaltex-probiotic-md-60-milijardi-meta-detox-slim-active-formula",
       "name": "Kaltex PROBIOTIC MD 60 Milijardi: META-DETOX & SLIM-ACTIVE Formula",
       "store": "Dobrobit",
@@ -4863,6 +4848,21 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/kaltex-probiotic-md-60-milijardi",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_sagas-rc-15-mg-citrate-bisglycinate-magnezijum-za-energiju-i-zdravlje-misica",
+      "name": "Sagas Rc 15 Mg Citrate & Bisglycinate – Magnezijum za Energiju i Zdravlje Mišića",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Magnezijum",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/sagas-rc-15-mg-citrate-bisglycinate-768x733.png?v=1739787795",
+      "original_price": 2200.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/sagas-rc-15-mg-citrate-bisglycinate-magnezijum-za-energiju-i-zdravlje-misica",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -5392,17 +5392,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_ultimate-nutrition-veggie-greens-prirodni-dodatak-za-energiju",
-      "name": "Ultimate Nutrition Veggie Greens – Prirodni Dodatak Za Energiju",
+      "id": "dobrobit_now-foods-vitamin-b-1-100-mg-podrska-za-energiju-i-nervni-sistem",
+      "name": "NOW Foods Vitamin B-1 100 mg – Podrška Za Energiju i Nervni Sistem",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ultimate-nutrition-veggie-greens-510g.webp?v=1734453147",
-      "original_price": 7090.0,
-      "discount_price": null,
-      "discount_percent": 0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-vitamin-b-1-100mg-100-tableta.png?v=1731428545",
+      "original_price": 1390.0,
+      "discount_price": 1280.0,
+      "discount_percent": 8,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/ultimate-nutrition-veggie-greens-prirodni-dodatak-za-energiju",
+      "product_url": "https://dobrobit.rs/products/now-foods-vitamin-b-1-100-mg-podrska-za-energiju-i-nervni-sistem",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -5512,17 +5512,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_now-foods-vitamin-b-1-100-mg-podrska-za-energiju-i-nervni-sistem",
-      "name": "NOW Foods Vitamin B-1 100 mg – Podrška Za Energiju i Nervni Sistem",
+      "id": "dobrobit_ultimate-nutrition-veggie-greens-prirodni-dodatak-za-energiju",
+      "name": "Ultimate Nutrition Veggie Greens – Prirodni Dodatak Za Energiju",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-vitamin-b-1-100mg-100-tableta.png?v=1731428545",
-      "original_price": 1390.0,
-      "discount_price": 1280.0,
-      "discount_percent": 8,
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ultimate-nutrition-veggie-greens-510g.webp?v=1734453147",
+      "original_price": 7090.0,
+      "discount_price": null,
+      "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-vitamin-b-1-100-mg-podrska-za-energiju-i-nervni-sistem",
+      "product_url": "https://dobrobit.rs/products/ultimate-nutrition-veggie-greens-prirodni-dodatak-za-energiju",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -5872,21 +5872,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_now-foods-womens-probiotic-20-billion-probiotik-za-zensko-zdravlje",
-      "name": "NOW Foods Women's Probiotic 20 Billion - Probiotik Za Žensko Zdravlje",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Probiotici",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-women-s-probiotic-20-billion.png?v=1737718132",
-      "original_price": 4800.0,
-      "discount_price": 4490.0,
-      "discount_percent": 6,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-womens-probiotic-20-billion-probiotik-za-zensko-zdravlje",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_solgar-selen-bez-kvasca-100-mcg-podrska-imunitetu-i-antioksidativnoj-zastiti",
       "name": "Solgar Selen, Bez Kvasca, 100 mcg – Podrška Imunitetu i Antioksidativnoj Zaštiti",
       "store": "Dobrobit",
@@ -5902,17 +5887,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_swanson-vitamin-d3-2000-iu-50-mcg-250-kapsula-veca-potencija",
-      "name": "Swanson Vitamin D3, 2000 IU (50 mcg), 250 Kapsula - Veća Potencija",
+      "id": "dobrobit_now-foods-womens-probiotic-20-billion-probiotik-za-zensko-zdravlje",
+      "name": "NOW Foods Women's Probiotic 20 Billion - Probiotik Za Žensko Zdravlje",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/swanson-d3-2000iu-dobrobit.webp?v=1742646965",
-      "original_price": 2950.0,
-      "discount_price": null,
-      "discount_percent": 0,
+      "category": "Probiotici",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-women-s-probiotic-20-billion.png?v=1737718132",
+      "original_price": 4800.0,
+      "discount_price": 4490.0,
+      "discount_percent": 6,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/swanson-vitamin-d3-2000-iu-50-mcg-250-kapsula-veca-potencija",
+      "product_url": "https://dobrobit.rs/products/now-foods-womens-probiotic-20-billion-probiotik-za-zensko-zdravlje",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -5928,6 +5913,21 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/ultimate-nutrition-bcaa-12-000-vrhunski-aminokiselinski-suplement-za-brzi-oporavak",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_swanson-vitamin-d3-2000-iu-50-mcg-250-kapsula-veca-potencija",
+      "name": "Swanson Vitamin D3, 2000 IU (50 mcg), 250 Kapsula - Veća Potencija",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/swanson-d3-2000iu-dobrobit.webp?v=1742646965",
+      "original_price": 2950.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/swanson-vitamin-d3-2000-iu-50-mcg-250-kapsula-veca-potencija",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6037,21 +6037,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_haya-labs-magnesium-citrate-200mg-podrska-kostima-i-energiji",
-      "name": "Haya Labs Magnesium Citrate 200mg – Podrška kostima i energiji",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Magnezijum",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/94_pm_HAYA_MAGNESIUM-CITRATE-200MG_100TABS.jpg?v=1738612627",
-      "original_price": 2200.0,
-      "discount_price": 1890.0,
-      "discount_percent": 14,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/haya-labs-magnesium-citrate-200mg-podrska-kostima-i-energiji",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_now-foods-5-htp-50-mg-podrska-dobrom-raspolozenju",
       "name": "NOW Foods 5-HTP 50 mg – Podrška Dobrom Raspoloženju",
       "store": "Dobrobit",
@@ -6063,6 +6048,21 @@
       "discount_percent": 8,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/now-foods-5-htp-50-mg-podrska-dobrom-raspolozenju",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_haya-labs-magnesium-citrate-200mg-podrska-kostima-i-energiji",
+      "name": "Haya Labs Magnesium Citrate 200mg – Podrška kostima i energiji",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Magnezijum",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/94_pm_HAYA_MAGNESIUM-CITRATE-200MG_100TABS.jpg?v=1738612627",
+      "original_price": 2200.0,
+      "discount_price": 1890.0,
+      "discount_percent": 14,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/haya-labs-magnesium-citrate-200mg-podrska-kostima-i-energiji",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6093,21 +6093,6 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/terranova-omega-3-6-7-9-ulje-250-ml-podrska-srcu-i-kozi",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "dobrobit_solgar-probavni-enzimi-biljnog-porekla-za-bolje-varenje-i-apsorpciju",
-      "name": "Solgar Probavni Enzimi Biljnog Porekla – Za Bolje Varenje i Apsorpciju",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/solgar-probavni-enzimi-biljnog-porekla.jpg?v=1738363234",
-      "original_price": 2100.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/solgar-probavni-enzimi-biljnog-porekla-za-bolje-varenje-i-apsorpciju",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6247,6 +6232,21 @@
       "date_scraped": "2026-12-09"
     },
     {
+      "id": "dobrobit_solgar-probavni-enzimi-biljnog-porekla-za-bolje-varenje-i-apsorpciju",
+      "name": "Solgar Probavni Enzimi Biljnog Porekla – Za Bolje Varenje i Apsorpciju",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/solgar-probavni-enzimi-biljnog-porekla.jpg?v=1738363234",
+      "original_price": 2100.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/solgar-probavni-enzimi-biljnog-porekla-za-bolje-varenje-i-apsorpciju",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
       "id": "dobrobit_salvit-omega-vit-d-15ml-kompleks-za-decu-3-sa-omega-3-i-vitaminom-d",
       "name": "Salvit Omega-Vit D 15ml – Kompleks Za Decu 3+ Sa Omega 3 i Vitaminom D",
       "store": "Dobrobit",
@@ -6262,6 +6262,21 @@
       "date_scraped": "2026-12-09"
     },
     {
+      "id": "dobrobit_the-nutrition-beta-alanin-500-g-podrska-snazi-i-izdrzljivosti",
+      "name": "The Nutrition Beta Alanin 500 g – Podrška Snazi i Izdržljivosti",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Amino kiseline",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/the-nutrition-the-beta-alanine-500g.webp?v=1742467617",
+      "original_price": 3090.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/the-nutrition-beta-alanin-500-g-podrska-snazi-i-izdrzljivosti",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
       "id": "dobrobit_ostrovit-folna-kiselina-90-tableta-podrska-za-trudnice-i-zdravlje-celija",
       "name": "OstroVit Folna Kiselina 90 Tableta – Podrška Za Trudnice i Zdravlje Ćelija",
       "store": "Dobrobit",
@@ -6273,6 +6288,21 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/ostrovit-folna-kiselina-90-tableta-podrska-za-trudnice-i-zdravlje-celija",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_ostrovit-creatine-monohydrate-bundle-paket-za-maksimalnu-snagu-i-misicni-volumen",
+      "name": "OstroVit Creatine Monohydrate Bundle – Paket za maksimalnu snagu i mišićni volumen",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/osrtovit-kreatin-monohidrat.png?v=1775505116",
+      "original_price": 9600.0,
+      "discount_price": 7440.0,
+      "discount_percent": 22,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/ostrovit-creatine-monohydrate-paket-tri-kreatina",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6307,21 +6337,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_ostrovit-creatine-monohydrate-bundle-paket-za-maksimalnu-snagu-i-misicni-volumen",
-      "name": "OstroVit Creatine Monohydrate Bundle – Paket za maksimalnu snagu i mišićni volumen",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/osrtovit-kreatin-monohidrat.png?v=1775505116",
-      "original_price": 9600.0,
-      "discount_price": 7440.0,
-      "discount_percent": 22,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/ostrovit-creatine-monohydrate-paket-tri-kreatina",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_now-foods-astaxanthin-4-mg-mocan-antioksidans-za-zdravlje-koze-i-ociju",
       "name": "NOW Foods Astaxanthin 4 mg – Moćan Antioksidans za Zdravlje Kože i Očiju",
       "store": "Dobrobit",
@@ -6333,36 +6348,6 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/now-foods-astaxanthin-4-mg-mocan-antioksidans-za-zdravlje-koze-i-ociju",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "dobrobit_applied-nutrition-turk-x-turkesterone-plus-100mg-po-serviranju-za-rast-misica",
-      "name": "Applied Nutrition TURK-X Turkesterone Plus - 100mg po Serviranju za Rast Mišića",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/applied-nutrition-turk-x-turkesteron.webp?v=1758273785",
-      "original_price": 3000.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/applied-nutrition-turk-x-turkesterone-plus-100mg",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "dobrobit_the-nutrition-beta-alanin-500-g-podrska-snazi-i-izdrzljivosti",
-      "name": "The Nutrition Beta Alanin 500 g – Podrška Snazi i Izdržljivosti",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Amino kiseline",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/the-nutrition-the-beta-alanine-500g.webp?v=1742467617",
-      "original_price": 3090.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/the-nutrition-beta-alanin-500-g-podrska-snazi-i-izdrzljivosti",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6382,17 +6367,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_terranova-hrom-kompleks-200-mcg-50-kapsula-podrska-metabolizmu-secera",
-      "name": "Terranova Hrom Kompleks 200 mcg, 50 Kapsula - Podrška Metabolizmu Šećera",
+      "id": "dobrobit_applied-nutrition-turk-x-turkesterone-plus-100mg-po-serviranju-za-rast-misica",
+      "name": "Applied Nutrition TURK-X Turkesterone Plus - 100mg po Serviranju za Rast Mišića",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Hrom",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/terranova-hrom-200-mcg-50-kapsula.jpg?v=1732967091",
-      "original_price": 1770.0,
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/applied-nutrition-turk-x-turkesteron.webp?v=1758273785",
+      "original_price": 3000.0,
       "discount_price": null,
       "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/terranova-hrom-kompleks-200-mg-50-kapsula-podrska-metabolizmu-secera",
+      "product_url": "https://dobrobit.rs/products/applied-nutrition-turk-x-turkesterone-plus-100mg",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6427,6 +6412,21 @@
       "date_scraped": "2026-12-09"
     },
     {
+      "id": "dobrobit_kaltex-gastro-biotic-probiotici-enzimi-i-biljke-sveobuhvatna-podrska-varenju",
+      "name": "Kaltex GASTRO-BIOTIC: Probiotici, Enzimi i Biljke – Sveobuhvatna Podrška Varenju",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Probiotici",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/gastro-biotic.webp?v=1764104900",
+      "original_price": 900.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/kaltex-gastro-biotic-probiotici-enzimi",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
       "id": "dobrobit_terranova-silimarin-500mg-50-kapsula-za-zastitu-i-regeneraciju-jetre",
       "name": "Terranova Silimarin 500mg, 50 Kapsula – Za Zaštitu i Regeneraciju Jetre",
       "store": "Dobrobit",
@@ -6442,17 +6442,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_kaltex-gastro-biotic-probiotici-enzimi-i-biljke-sveobuhvatna-podrska-varenju",
-      "name": "Kaltex GASTRO-BIOTIC: Probiotici, Enzimi i Biljke – Sveobuhvatna Podrška Varenju",
+      "id": "dobrobit_terranova-hrom-kompleks-200-mcg-50-kapsula-podrska-metabolizmu-secera",
+      "name": "Terranova Hrom Kompleks 200 mcg, 50 Kapsula - Podrška Metabolizmu Šećera",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Probiotici",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/gastro-biotic.webp?v=1764104900",
-      "original_price": 900.0,
+      "category": "Hrom",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/terranova-hrom-200-mcg-50-kapsula.jpg?v=1732967091",
+      "original_price": 1770.0,
       "discount_price": null,
       "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/kaltex-gastro-biotic-probiotici-enzimi",
+      "product_url": "https://dobrobit.rs/products/terranova-hrom-kompleks-200-mg-50-kapsula-podrska-metabolizmu-secera",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6667,21 +6667,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_now-foods-chlorella-1000-mg-prirodna-podrska-za-detoksikaciju-i-energiju",
-      "name": "NOW Foods Chlorella 1000 mg - Prirodna Podrška Za Detoksikaciju i Energiju",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-chlorella-1000-mg.png?v=1737538738",
-      "original_price": 3190.0,
-      "discount_price": 2790.0,
-      "discount_percent": 13,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-chlorella-1000-mg-prirodna-podrska-za-detoksikaciju-i-energiju",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_swanson-acetyl-l-carnitine-500-mg-podrska-energiji-i-funkciji-mozga",
       "name": "Swanson Acetyl L-Carnitine 500 mg – Podrška Energiji i Funkciji Mozga",
       "store": "Dobrobit",
@@ -6693,6 +6678,21 @@
       "discount_percent": 5,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/swanson-acetyl-l-carnitine-500-mg-podrska-energiji-i-funkciji-mozga",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_now-foods-chlorella-1000-mg-prirodna-podrska-za-detoksikaciju-i-energiju",
+      "name": "NOW Foods Chlorella 1000 mg - Prirodna Podrška Za Detoksikaciju i Energiju",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-chlorella-1000-mg.png?v=1737538738",
+      "original_price": 3190.0,
+      "discount_price": 2790.0,
+      "discount_percent": 13,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-chlorella-1000-mg-prirodna-podrska-za-detoksikaciju-i-energiju",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6712,21 +6712,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_solgar-magnezijum-sa-vitaminom-b6-energija-i-podrska-za-misice",
-      "name": "Solgar Magnezijum sa vitaminom B6 – Energija i Podrška za Mišiće",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Magnezijum",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/magnezijum-vitamin-b6-tablete.webp?v=1731856995",
-      "original_price": 1750.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/solgar-magnezijum-sa-vitaminom-b6-100-tableta",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_terranova-living-multinutrient-50-kapsula-sveobuhvatna-dnevna-podrska",
       "name": "Terranova Living Multinutrient, 50 Kapsula - Sveobuhvatna Dnevna Podrška",
       "store": "Dobrobit",
@@ -6738,6 +6723,21 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/terranova-living-multinutrient-50-kapsula-sveobuhvatna-dnevna-podrska",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_solgar-magnezijum-sa-vitaminom-b6-energija-i-podrska-za-misice",
+      "name": "Solgar Magnezijum sa vitaminom B6 – Energija i Podrška za Mišiće",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Magnezijum",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/magnezijum-vitamin-b6-tablete.webp?v=1731856995",
+      "original_price": 1750.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/solgar-magnezijum-sa-vitaminom-b6-100-tableta",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6787,17 +6787,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_now-foods-spirulina-500-mg-nutritivna-podrska-za-telo",
-      "name": "NOW Foods Spirulina 500 mg - Nutritivna Podrška Za Telo",
+      "id": "dobrobit_ostrovit-sojin-protein-izolat-390g-prirodni-za-misicnu-podrsku",
+      "name": "OstroVit Sojin Protein Izolat 390g – Prirodni, Za Mišićnu Podršku",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Spirulina",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-spirulina-500-mg.png?v=1737721036",
-      "original_price": 1750.0,
-      "discount_price": 1480.0,
-      "discount_percent": 15,
+      "category": "Proteini",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-sojin-protein-izolat.png?v=1733907804",
+      "original_price": 1590.0,
+      "discount_price": null,
+      "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-spirulina-500-mg-nutritivna-podrska-za-telo",
+      "product_url": "https://dobrobit.rs/products/ostrovit-sojin-protein-izolat-390g-prirodni-za-misicnu-podrsku",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6828,6 +6828,21 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/terranova-alfaliponska-kiselina-300-mg-kompleks-50-kapsula-antioksidans",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_now-foods-spirulina-500-mg-nutritivna-podrska-za-telo",
+      "name": "NOW Foods Spirulina 500 mg - Nutritivna Podrška Za Telo",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Spirulina",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-spirulina-500-mg.png?v=1737721036",
+      "original_price": 1750.0,
+      "discount_price": 1480.0,
+      "discount_percent": 15,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-spirulina-500-mg-nutritivna-podrska-za-telo",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -6937,21 +6952,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_solgar-biotin-300-mcg-100-tableta-podrska-zdravlju-koze-kose-i-noktiju",
-      "name": "Solgar Biotin, 300 mcg, 100 Tableta – Podrška Zdravlju Kože, Kose i Noktiju",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/solgar-biotin-300-mcg-100-tableta.webp?v=1732133748",
-      "original_price": 1900.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/solgar-biotin-300-mcg-100-tableta-podrska-zdravlju-koze-kose-i-noktiju",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_vitalikum-calcium-magnesium-zinc-d3-minerali-za-jake-kosti-i-energiju",
       "name": "Vitalikum Calcium-Magnesium-Zinc-D3 – Minerali Za Jake Kosti i Energiju",
       "store": "Dobrobit",
@@ -6967,17 +6967,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_ostrovit-sojin-protein-izolat-390g-prirodni-za-misicnu-podrsku",
-      "name": "OstroVit Sojin Protein Izolat 390g – Prirodni, Za Mišićnu Podršku",
+      "id": "dobrobit_solgar-biotin-300-mcg-100-tableta-podrska-zdravlju-koze-kose-i-noktiju",
+      "name": "Solgar Biotin, 300 mcg, 100 Tableta – Podrška Zdravlju Kože, Kose i Noktiju",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Proteini",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-sojin-protein-izolat.png?v=1733907804",
-      "original_price": 1590.0,
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/solgar-biotin-300-mcg-100-tableta.webp?v=1732133748",
+      "original_price": 1900.0,
       "discount_price": null,
       "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/ostrovit-sojin-protein-izolat-390g-prirodni-za-misicnu-podrsku",
+      "product_url": "https://dobrobit.rs/products/solgar-biotin-300-mcg-100-tableta-podrska-zdravlju-koze-kose-i-noktiju",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -7117,21 +7117,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_salvit-kalcijum-magnezijum-cink-za-zdrave-kosti-misice-i-nervni-sistem",
-      "name": "Salvit Kalcijum Magnezijum Cink – Za Zdrave Kosti, Mišiće i Nervni Sistem",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Kompleksi minerala",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/salvit-kalcijum-magnezijum-cink-60-tableta.webp?v=1739623887",
-      "original_price": 1150.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/salvit-kalcijum-magnezijum-cink-zdrave-kosti-misici-nervni-sistem",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_haya-labs-high-potency-co-q10-100mg-energija-koza-i-imunitet",
       "name": "Haya Labs High Potency Co-Q10 100mg – Energija, Koža i Imunitet",
       "store": "Dobrobit",
@@ -7143,6 +7128,21 @@
       "discount_percent": 9,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/haya-labs-high-potency-co-q10-100mg-za-kozu-energiju-i-imunoloski-sistem",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_salvit-kalcijum-magnezijum-cink-za-zdrave-kosti-misice-i-nervni-sistem",
+      "name": "Salvit Kalcijum Magnezijum Cink – Za Zdrave Kosti, Mišiće i Nervni Sistem",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Kompleksi minerala",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/salvit-kalcijum-magnezijum-cink-60-tableta.webp?v=1739623887",
+      "original_price": 1150.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/salvit-kalcijum-magnezijum-cink-zdrave-kosti-misici-nervni-sistem",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -7192,17 +7192,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_ostrovit-marine-collagen-shot-kokos-breskva-80-ml",
-      "name": "OstroVit Marine Collagen Shot – Kokos Breskva 80 ml",
+      "id": "dobrobit_ultimate-nutrition-prostar-100-casein-protein-oporavak-i-zastita-misica",
+      "name": "Ultimate Nutrition Prostar 100% Casein Protein - Oporavak i Zaštita Mišića",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-riblji-kolagen-shot.webp?v=1755972648",
-      "original_price": 280.0,
+      "category": "Kazein",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ultimate-nutrition-prostar-casein-protein-vanilla-creme-2-27-kg.webp?v=1749541525",
+      "original_price": 12890.0,
       "discount_price": null,
       "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/ostrovit-marine-collagen-shot-kokos-breskva-80-ml",
+      "product_url": "https://dobrobit.rs/products/ultimate-nutrition-prostar-100-casein-protein-oporavak-i-zastita-misica",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -7222,32 +7222,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_ultimate-nutrition-prostar-100-casein-protein-oporavak-i-zastita-misica",
-      "name": "Ultimate Nutrition Prostar 100% Casein Protein - Oporavak i Zaštita Mišića",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Kazein",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ultimate-nutrition-prostar-casein-protein-vanilla-creme-2-27-kg.webp?v=1749541525",
-      "original_price": 12890.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/ultimate-nutrition-prostar-100-casein-protein-oporavak-i-zastita-misica",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "dobrobit_haya-labs-cordyceps-500mg-za-povecanje-energije-imuniteta-i-sportske-performanse",
-      "name": "Haya Labs Cordyceps 500mg – Za povećanje energije, imuniteta i sportske performanse",
+      "id": "dobrobit_ostrovit-marine-collagen-shot-kokos-breskva-80-ml",
+      "name": "OstroVit Marine Collagen Shot – Kokos Breskva 80 ml",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/30365_pm_cordy.jpg?v=1738587529",
-      "original_price": 2390.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-riblji-kolagen-shot.webp?v=1755972648",
+      "original_price": 280.0,
       "discount_price": null,
       "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/haya-labs-cordyceps-500mg-za-povecanje-energije-imuniteta-i-sportske-performanse",
+      "product_url": "https://dobrobit.rs/products/ostrovit-marine-collagen-shot-kokos-breskva-80-ml",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -7263,6 +7248,21 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/terranova-green-ph-alkalni-super-blend-prah-40g-za-ph-ravnotezu-i-vitalnost",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_haya-labs-cordyceps-500mg-za-povecanje-energije-imuniteta-i-sportske-performanse",
+      "name": "Haya Labs Cordyceps 500mg – Za povećanje energije, imuniteta i sportske performanse",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/30365_pm_cordy.jpg?v=1738587529",
+      "original_price": 2390.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/haya-labs-cordyceps-500mg-za-povecanje-energije-imuniteta-i-sportske-performanse",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -7312,6 +7312,21 @@
       "date_scraped": "2026-12-09"
     },
     {
+      "id": "dobrobit_terranova-fermentisana-kurkuma-50-kapsula-antioksidativna-podrska",
+      "name": "Terranova Fermentisana Kurkuma, 50 Kapsula - Antioksidativna Podrška",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Kurkumin",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/terranova-fermentisana-kurkuma-50-kapsula.jpg?v=1732969287",
+      "original_price": 3940.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/terranova-fermentisana-kurkuma-50-kapsula-antioksidativna-podrska",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
       "id": "dobrobit_now-foods-coq10-50-mg-podrska-energiji-i-kardiovaskularnom-zdravlju-50",
       "name": "NOW Foods CoQ10, 50 mg – Podrška Energiji i Kardiovaskularnom Zdravlju - 50",
       "store": "Dobrobit",
@@ -7342,17 +7357,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_terranova-fermentisana-kurkuma-50-kapsula-antioksidativna-podrska",
-      "name": "Terranova Fermentisana Kurkuma, 50 Kapsula - Antioksidativna Podrška",
+      "id": "dobrobit_terranova-koenzim-q10-30mg-50-kapsula-prirodna-energija-i-podrska-srcu",
+      "name": "Terranova Koenzim Q10 30mg, 50 Kapsula – Prirodna Energija i Podrška Srcu",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Kurkumin",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/terranova-fermentisana-kurkuma-50-kapsula.jpg?v=1732969287",
-      "original_price": 3940.0,
+      "category": "Koenzim Q10",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/coq_10_dobrobit.jpg?v=1736197164",
+      "original_price": 2775.0,
       "discount_price": null,
       "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/terranova-fermentisana-kurkuma-50-kapsula-antioksidativna-podrska",
+      "product_url": "https://dobrobit.rs/products/terranova-koenzim-q10-30mg-50-kapsula-prirodna-energija-i-podrska-srcu",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -7387,21 +7402,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_swanson-bromelain-500-mg-60-kapsula-podrska-probavi-i-zglobovima",
-      "name": "Swanson Bromelain 500 mg, 60 Kapsula - Podrška Probavi i Zglobovima",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/swanson-bromelain-500-mg-60-kapsula.jpg?v=1732800241",
-      "original_price": 3300.0,
-      "discount_price": 3120.0,
-      "discount_percent": 5,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/swanson-bromelain-500-mg-60-kapsula-podrska-probavi-i-zglobovima",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_ultimate-muscle-duo-whey-kreatin-za-snagu-i-rast-misica",
       "name": "Ultimate Muscle Duo – Whey + Kreatin za Snagu i Rast Mišića",
       "store": "Dobrobit",
@@ -7413,6 +7413,21 @@
       "discount_percent": 10,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/ultimate-muscle-duo-snaga-i-rast-u-jednom-paketu",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_swanson-bromelain-500-mg-60-kapsula-podrska-probavi-i-zglobovima",
+      "name": "Swanson Bromelain 500 mg, 60 Kapsula - Podrška Probavi i Zglobovima",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/swanson-bromelain-500-mg-60-kapsula.jpg?v=1732800241",
+      "original_price": 3300.0,
+      "discount_price": 3120.0,
+      "discount_percent": 5,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/swanson-bromelain-500-mg-60-kapsula-podrska-probavi-i-zglobovima",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -7507,21 +7522,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_terranova-koenzim-q10-30mg-50-kapsula-prirodna-energija-i-podrska-srcu",
-      "name": "Terranova Koenzim Q10 30mg, 50 Kapsula – Prirodna Energija i Podrška Srcu",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Koenzim Q10",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/coq_10_dobrobit.jpg?v=1736197164",
-      "original_price": 2775.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/terranova-koenzim-q10-30mg-50-kapsula-prirodna-energija-i-podrska-srcu",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_master-of-pharmacy-beta-cd-glukan-60-tableta-ojacajte-imunitet-i-povecajte-otpornost-na-infekcije",
       "name": "Master of Pharmacy Beta CD Glukan 60 Tableta – Ojačajte Imunitet i Povećajte Otpornost Na Infekcije",
       "store": "Dobrobit",
@@ -7597,21 +7597,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_ostrovit-chaga-60-kapsula-imunitet-i-antioksidativna-podrska",
-      "name": "OstroVit Chaga 60 Kapsula – Imunitet i Antioksidativna Podrška",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-chaga.png?v=1733911604",
-      "original_price": 1890.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/ostrovit-chaga-60-kapsula-imunitet-i-antioksidativna-podrska",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_solgar-prenatal-nutrients-podrska-zdravlju-majke-i-razvoju-bebe-120",
       "name": "Solgar Prenatal Nutrients – Podrška Zdravlju Majke i Razvoju Bebe - 120",
       "store": "Dobrobit",
@@ -7638,6 +7623,21 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/solgar-prenatal-nutrients-podrska-zdravlju-majke-i-razvoju-bebe",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_ostrovit-chaga-60-kapsula-imunitet-i-antioksidativna-podrska",
+      "name": "OstroVit Chaga 60 Kapsula – Imunitet i Antioksidativna Podrška",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-chaga.png?v=1733911604",
+      "original_price": 1890.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/ostrovit-chaga-60-kapsula-imunitet-i-antioksidativna-podrska",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -7717,21 +7717,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_haya-labs-coq10-30mg-za-energiju-zdravlje-koze-i-imunoloski-sistem",
-      "name": "Haya Labs CoQ10 30mg – Za energiju, zdravlje kože i imunološki sistem",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Koenzim Q10",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/14-coq10-30mg.jpg?v=1738587854",
-      "original_price": 2500.0,
-      "discount_price": 2190.0,
-      "discount_percent": 12,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/haya-labs-coq10-30mg-za-energiju-zdravlje-koze-i-imunoloski-sistem",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_terranova-antioksidativni-nutrijent-kompleks-50-kapsula-zastita-celija",
       "name": "Terranova Antioksidativni Nutrijent Kompleks, 50 Kapsula - Zaštita Ćelija",
       "store": "Dobrobit",
@@ -7762,17 +7747,17 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_haya-labs-hyaluronic-acid-40mg-zdravlje-koze-zglobova-i-ociju",
-      "name": "Haya Labs Hyaluronic Acid 40mg – Zdravlje Kože, Zglobova i Očiju",
+      "id": "dobrobit_solgar-beta-glukan-60-tableta-podrska-imunitetu-i-zdravlju-celija",
+      "name": "Solgar Beta Glukan, 60 Tableta – Podrška Imunitetu i Zdravlju Ćelija",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Hijaluronska kiselina",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/103-hyaluronic-acid-40mg.jpg?v=1738591351",
-      "original_price": 2000.0,
-      "discount_price": 1740.0,
-      "discount_percent": 13,
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/solgar-beta-glucans-60-tableta.webp?v=1732195478",
+      "original_price": 3800.0,
+      "discount_price": null,
+      "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/haya-labs-hyaluronic-acid-40mg-pomoc-za-zdravlje-koze-zglobova-i-ociju",
+      "product_url": "https://dobrobit.rs/products/solgar-beta-glukan-60-tableta-podrska-imunitetu-i-zdravlju-celija",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -7792,17 +7777,32 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_solgar-beta-glukan-60-tableta-podrska-imunitetu-i-zdravlju-celija",
-      "name": "Solgar Beta Glukan, 60 Tableta – Podrška Imunitetu i Zdravlju Ćelija",
+      "id": "dobrobit_haya-labs-hyaluronic-acid-40mg-zdravlje-koze-zglobova-i-ociju",
+      "name": "Haya Labs Hyaluronic Acid 40mg – Zdravlje Kože, Zglobova i Očiju",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/solgar-beta-glucans-60-tableta.webp?v=1732195478",
-      "original_price": 3800.0,
-      "discount_price": null,
-      "discount_percent": 0,
+      "category": "Hijaluronska kiselina",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/103-hyaluronic-acid-40mg.jpg?v=1738591351",
+      "original_price": 2000.0,
+      "discount_price": 1740.0,
+      "discount_percent": 13,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/solgar-beta-glukan-60-tableta-podrska-imunitetu-i-zdravlju-celija",
+      "product_url": "https://dobrobit.rs/products/haya-labs-hyaluronic-acid-40mg-pomoc-za-zdravlje-koze-zglobova-i-ociju",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_haya-labs-coq10-30mg-za-energiju-zdravlje-koze-i-imunoloski-sistem",
+      "name": "Haya Labs CoQ10 30mg – Za energiju, zdravlje kože i imunološki sistem",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Koenzim Q10",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/14-coq10-30mg.jpg?v=1738587854",
+      "original_price": 2500.0,
+      "discount_price": 2190.0,
+      "discount_percent": 12,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/haya-labs-coq10-30mg-za-energiju-zdravlje-koze-i-imunoloski-sistem",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -7957,21 +7957,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "dobrobit_nutriversum-hair-skin-nail-60-kapsula-kompleks-za-lepotu-i-zdravlje",
-      "name": "Nutriversum Hair Skin Nail, 60 kapsula – Kompleks za Lepotu i Zdravlje",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/hair_skin_nail_60caps-nutriversum.png?v=1742252546",
-      "original_price": 2100.0,
-      "discount_price": 1890.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/nutriversum-hair-skin-nail-60-kapsula-kompleks-za-lepotu-i-zdravlje",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "dobrobit_amix-magnechel-magnezijum-bisglicinat-helat-napitak-mango-20x7g",
       "name": "Amix MagneChel Magnezijum Bisglicinat Helat Napitak – Mango 20x7g",
       "store": "Dobrobit",
@@ -7983,6 +7968,21 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/amix-magnechel-magnezijum-bisglicinat-helat-napitak-mango-20kesica-7g",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "dobrobit_nutriversum-hair-skin-nail-60-kapsula-kompleks-za-lepotu-i-zdravlje",
+      "name": "Nutriversum Hair Skin Nail, 60 kapsula – Kompleks za Lepotu i Zdravlje",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/hair_skin_nail_60caps-nutriversum.png?v=1742252546",
+      "original_price": 2100.0,
+      "discount_price": 1890.0,
+      "discount_percent": 10,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/nutriversum-hair-skin-nail-60-kapsula-kompleks-za-lepotu-i-zdravlje",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -8797,6 +8797,21 @@
       "date_scraped": "2026-12-09"
     },
     {
+      "id": "exyu-fitness_superior-whey-core-5000g",
+      "name": "Superior Whey Core, 5000g",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/10/superior-whey-core-5000gr-4863.webp",
+      "original_price": 13500.0,
+      "discount_price": 10700.0,
+      "discount_percent": 21,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/proteini/superior-whey-core-5000gr/",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
       "id": "exyu-fitness_vitalikum-matrix-pro-isolate-2700-gr",
       "name": "Vitalikum Matrix Pro Isolate - 2700 gr",
       "store": "ExYu Fitness",
@@ -8868,6 +8883,21 @@
       "discount_percent": 12,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/proteini/whey-protein-isolate/5-stars-whey-isolate-2-kg/",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "exyu-fitness_yamamoto-kre-alkalyn-performance-120kap",
+      "name": "Yamamoto Kre-Alkalyn Performance  120kap",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/10/yamamoto-kre-alkalyn-performance-120kap-3933.webp",
+      "original_price": 3550.0,
+      "discount_price": 3190.0,
+      "discount_percent": 10,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/kreatin/kreatini-novije-generacije/yamamoto-kre-alkalyn-performance-120kap/",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -9033,6 +9063,21 @@
       "discount_percent": 6,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/suplementi/applied-nutrition-critical-whey-2270gr/",
+      "in_stock": true,
+      "date_scraped": "2026-12-09"
+    },
+    {
+      "id": "exyu-fitness_maxler-kre-alkalyn-120kap",
+      "name": "Maxler Kre-Alkalyn 120kap",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/10/maxler-kre-alkalyn-120kap-3935.webp",
+      "original_price": 3200.0,
+      "discount_price": 2900.0,
+      "discount_percent": 9,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/kreatin/kreatini-novije-generacije/maxler-kre-alkalyn-120kap/",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -9247,21 +9292,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "exyu-fitness_nutrex-lipo-6-intense-uc",
-      "name": "Nutrex Lipo 6 Intense  UC",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/11/nutrex-lipo-intese.webp",
-      "original_price": 4900.0,
-      "discount_price": 4300.0,
-      "discount_percent": 12,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/sagorevaci-masti/kompleksni-sagorevaci-masti/nutrex-lipo-6-intense-uc/",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "exyu-fitness_zoomad-labs-oneraw-glutaminerok-127",
       "name": "Zoomad Labs OneRaw Glutamine(rok 1/27)",
       "store": "ExYu Fitness",
@@ -9442,21 +9472,6 @@
       "date_scraped": "2026-12-09"
     },
     {
-      "id": "exyu-fitness_superior-whey-core-5000g",
-      "name": "Superior Whey Core, 5000g",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/10/superior-whey-core-5000gr-4863.webp",
-      "original_price": 13500.0,
-      "discount_price": 10700.0,
-      "discount_percent": 21,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/proteini/superior-whey-core-5000gr/",
-      "in_stock": false,
-      "date_scraped": "2026-12-09"
-    },
-    {
       "id": "exyu-fitness_tesla-whey-charger-100-5000-gr",
       "name": "Tesla Whey Charger 100, 5000 gr",
       "store": "ExYu Fitness",
@@ -9483,21 +9498,6 @@
       "discount_percent": 12,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/proteini/tesla-whey-charger-100-protein-2270gr/",
-      "in_stock": false,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "exyu-fitness_yamamoto-kre-alkalyn-performance-120kap",
-      "name": "Yamamoto Kre-Alkalyn Performance  120kap",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/10/yamamoto-kre-alkalyn-performance-120kap-3933.webp",
-      "original_price": 3550.0,
-      "discount_price": 3190.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/kreatin/kreatini-novije-generacije/yamamoto-kre-alkalyn-performance-120kap/",
       "in_stock": false,
       "date_scraped": "2026-12-09"
     },
@@ -9558,21 +9558,6 @@
       "discount_percent": 60,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/zdravlje/vitalikum-antioxidant-matrix-90-caps/",
-      "in_stock": false,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "exyu-fitness_maxler-kre-alkalyn-120kap",
-      "name": "Maxler Kre-Alkalyn 120kap",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/10/maxler-kre-alkalyn-120kap-3935.webp",
-      "original_price": 3200.0,
-      "discount_price": 2900.0,
-      "discount_percent": 9,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/kreatin/kreatini-novije-generacije/maxler-kre-alkalyn-120kap/",
       "in_stock": false,
       "date_scraped": "2026-12-09"
     },
@@ -9802,6 +9787,21 @@
       "date_scraped": "2026-12-09"
     },
     {
+      "id": "exyu-fitness_nutrex-lipo-6-intense-uc",
+      "name": "Nutrex Lipo 6 Intense  UC",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/11/nutrex-lipo-intese.webp",
+      "original_price": 4900.0,
+      "discount_price": 4300.0,
+      "discount_percent": 12,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/sagorevaci-masti/kompleksni-sagorevaci-masti/nutrex-lipo-6-intense-uc/",
+      "in_stock": false,
+      "date_scraped": "2026-12-09"
+    },
+    {
       "id": "exyu-fitness_ostrovit-caffeine-supreme-pure",
       "name": "Ostrovit Caffeine Supreme Pure",
       "store": "ExYu Fitness",
@@ -9948,21 +9948,6 @@
       "discount_percent": 20,
       "currency": "RSD",
       "product_url": "https://www.ogistra-nutrition-shop.com/pre-workout/1080-2531-the-beast-300g-blue-ice.html#/223-ukus-blue_ice_plava_malina",
-      "in_stock": true,
-      "date_scraped": "2026-12-09"
-    },
-    {
-      "id": "ogistra-nutrition_pro-bar-60gr-basic-supplements",
-      "name": "PRO BAR / 60GR - BASIC SUPPLEMENTS",
-      "store": "Ogistra Nutrition",
-      "store_url": "https://www.ogistra-nutrition-shop.com",
-      "category": "Ostalo",
-      "image_url": "https://www.ogistra-nutrition-shop.com/4907-home_default/pro-bar-60g-basic-supplements.jpg",
-      "original_price": 210.0,
-      "discount_price": 126.0,
-      "discount_percent": 40,
-      "currency": "RSD",
-      "product_url": "https://www.ogistra-nutrition-shop.com/proteinske-cokoladice/1218-3510-pro-bar-60g-basic-supplements.html#/299-ukus-chocolate_strawberry",
       "in_stock": true,
       "date_scraped": "2026-12-09"
     },
@@ -13029,10 +13014,10 @@
   ],
   "weekly_summary": {
     "week_of": "2026-12-07",
-    "generated_at": "2026-12-09 03:08",
-    "total_products": 867,
-    "total_discounted": 330,
-    "avg_discount_percent": 17.0,
+    "generated_at": "2026-12-09 19:47",
+    "total_products": 866,
+    "total_discounted": 329,
+    "avg_discount_percent": 16.9,
     "top_discounts": [
       {
         "id": "titaniumsport_muscular-regenerative-booster-krema",
@@ -13166,21 +13151,6 @@
         "discount_percent": 40,
         "currency": "RSD",
         "product_url": "https://www.ogistra-nutrition-shop.com/katalog/1743-4628-pro-bar-layered-proteinska-cokoladica-tamna-cokolada-visnja-24-x-40-g-basic-supplements.html#/426-velicina-1_kutija_24_komada",
-        "in_stock": true,
-        "date_scraped": "2026-12-09"
-      },
-      {
-        "id": "ogistra-nutrition_pro-bar-60gr-basic-supplements",
-        "name": "PRO BAR / 60GR - BASIC SUPPLEMENTS",
-        "store": "Ogistra Nutrition",
-        "store_url": "https://www.ogistra-nutrition-shop.com",
-        "category": "Ostalo",
-        "image_url": "https://www.ogistra-nutrition-shop.com/4907-home_default/pro-bar-60g-basic-supplements.jpg",
-        "original_price": 210.0,
-        "discount_price": 126.0,
-        "discount_percent": 40,
-        "currency": "RSD",
-        "product_url": "https://www.ogistra-nutrition-shop.com/proteinske-cokoladice/1218-3510-pro-bar-60g-basic-supplements.html#/299-ukus-chocolate_strawberry",
         "in_stock": true,
         "date_scraped": "2026-12-09"
       },
@@ -13333,6 +13303,21 @@
         "product_url": "https://www.ogistra-nutrition-shop.com/sportska-garderoba/1584-4194-cut-off-majica-athletic-club-vintage-25.html#/2-velicina-m/11-boja-crna",
         "in_stock": true,
         "date_scraped": "2026-12-09"
+      },
+      {
+        "id": "ogistra-nutrition_bs-mens-oversize-t-shirt",
+        "name": "BS Men's Oversize T-Shirt",
+        "store": "Ogistra Nutrition",
+        "store_url": "https://www.ogistra-nutrition-shop.com",
+        "category": "Ostalo",
+        "image_url": "https://www.ogistra-nutrition-shop.com/5076-home_default/bs-men-s-oversize-t-shirt.jpg",
+        "original_price": 3100.0,
+        "discount_price": 1860.0,
+        "discount_percent": 40,
+        "currency": "RSD",
+        "product_url": "https://www.ogistra-nutrition-shop.com/sportska-garderoba/1669-4453-bs-men-s-oversize-t-shirt.html#/8-boja-belo/25-velicina-xl",
+        "in_stock": true,
+        "date_scraped": "2026-12-09"
       }
     ],
     "by_store": {
@@ -13362,9 +13347,9 @@
         "avg_discount": 15.4
       },
       "Ogistra Nutrition": {
-        "count": 34,
+        "count": 33,
         "store_url": "https://www.ogistra-nutrition-shop.com",
-        "avg_discount": 39.0
+        "avg_discount": 38.9
       },
       "Spartan Shop": {
         "count": 4,
@@ -13511,8 +13496,8 @@
         "avg_discount": 15.4
       },
       "Ostalo": {
-        "count": 34,
-        "avg_discount": 39.0
+        "count": 33,
+        "avg_discount": 38.9
       },
       "Kreatin": {
         "count": 2,
@@ -13590,9 +13575,9 @@
       "status": "warn:no_products"
     },
     "Ogistra Nutrition": {
-      "total": 34,
-      "with_prices": 34,
-      "with_discounts": 34,
+      "total": 33,
+      "with_prices": 33,
+      "with_discounts": 33,
       "status": "ok"
     },
     "SuperProtein": {
