@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-14T03:00:21.209685",
+  "scraped_at": "2026-12-15T00:00:32.486918",
   "stores_scraped": [
     "Supplement Store",
     "GymBeam",
@@ -18,8 +18,8 @@
     "X Sport"
   ],
   "stores_failed": [],
-  "total_products": 907,
-  "total_discounted": 351,
+  "total_products": 908,
+  "total_discounted": 352,
   "products": [
     {
       "id": "fitlab_whey-critical-2kg-creatine-250g-applied-nutritiontm",
@@ -303,6 +303,21 @@
       "discount_percent": 20,
       "currency": "RSD",
       "product_url": "https://fitlab.rs/sr/proizvodi/whey-pro-2kg-creatine-ostrovit-300g-nutriversum",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "id": "fitlab_ashwagandha-30cap-yamamoto",
+      "name": "Ashwagandha 30cap - Yamamoto",
+      "store": "FitLab",
+      "store_url": "https://fitlab.rs",
+      "category": "Akcija",
+      "image_url": "https://fitlab.rs/products/2026/06/ashwagandha-30tb-yamamoto-1781777016178.webp",
+      "original_price": 1430.0,
+      "discount_price": 1144.0,
+      "discount_percent": 20,
+      "currency": "RSD",
+      "product_url": "https://fitlab.rs/sr/proizvodi/ashwagandha-30cap-yamamoto",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -1548,7 +1563,7 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/the-amino-whey-hydro-hidrolizovani-whey-protein-za-misicni-rast",
-      "in_stock": true,
+      "in_stock": false,
       "date_scraped": "2026-12-14"
     },
     {
@@ -2767,36 +2782,6 @@
       "date_scraped": "2026-12-14"
     },
     {
-      "id": "dobrobit_now-foods-nac-600-mg-sa-selenom-podrska-za-detoksikaciju-i-imunitet-100",
-      "name": "NOW Foods NAC 600 mg sa Selenom – Podrška za Detoksikaciju i Imunitet - 100",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Amino kiseline",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-nac-600-mg-100-kapsula.png?v=1731425579",
-      "original_price": 3390.0,
-      "discount_price": 3190.0,
-      "discount_percent": 6,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-nac-600-mg-sa-selenom-podrska-za-detoksikaciju-i-imunitet",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
-      "id": "dobrobit_now-foods-nac-600-mg-sa-selenom-podrska-za-detoksikaciju-i-imunitet-250",
-      "name": "NOW Foods NAC 600 mg sa Selenom – Podrška za Detoksikaciju i Imunitet - 250",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Amino kiseline",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-nac-600-mg-250-kapsula.png?v=1731425579",
-      "original_price": 6400.0,
-      "discount_price": 5990.0,
-      "discount_percent": 6,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-nac-600-mg-sa-selenom-podrska-za-detoksikaciju-i-imunitet",
-      "in_stock": false,
-      "date_scraped": "2026-12-14"
-    },
-    {
       "id": "dobrobit_qnt-creatine-monohydrate-cisti-kreatin-za-snagu-i-izdrzljivost-800g",
       "name": "QNT Creatine Monohydrate – Čisti Kreatin za Snagu i Izdržljivost - 800g",
       "store": "Dobrobit",
@@ -2842,6 +2827,36 @@
       "date_scraped": "2026-12-14"
     },
     {
+      "id": "dobrobit_now-foods-nac-600-mg-sa-selenom-podrska-za-detoksikaciju-i-imunitet-100",
+      "name": "NOW Foods NAC 600 mg sa Selenom – Podrška za Detoksikaciju i Imunitet - 100",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Amino kiseline",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-nac-600-mg-100-kapsula.png?v=1731425579",
+      "original_price": 3390.0,
+      "discount_price": 3190.0,
+      "discount_percent": 6,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-nac-600-mg-sa-selenom-podrska-za-detoksikaciju-i-imunitet",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "id": "dobrobit_now-foods-nac-600-mg-sa-selenom-podrska-za-detoksikaciju-i-imunitet-250",
+      "name": "NOW Foods NAC 600 mg sa Selenom – Podrška za Detoksikaciju i Imunitet - 250",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Amino kiseline",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-nac-600-mg-250-kapsula.png?v=1731425579",
+      "original_price": 6400.0,
+      "discount_price": 5990.0,
+      "discount_percent": 6,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-nac-600-mg-sa-selenom-podrska-za-detoksikaciju-i-imunitet",
+      "in_stock": false,
+      "date_scraped": "2026-12-14"
+    },
+    {
       "id": "dobrobit_ostrovit-astaxanthin-forte-snazan-antioksidans-90-kapsula",
       "name": "OstroVit Astaxanthin Forte - Snažan Antioksidans (90 kapsula)",
       "store": "Dobrobit",
@@ -2854,36 +2869,6 @@
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/ostrovit-astaxanthin-forte-snazan-antioksidans-90-kapsula",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
-      "id": "dobrobit_now-foods-selen-100-mcg-antioksidantna-podrska-za-imunitet-i-stitnu-zlezdu-100",
-      "name": "NOW Foods Selen 100 mcg – Antioksidantna Podrška za Imunitet i Štitnu Žlezdu - 100",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Selen",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-selenium-100-mcg-100-tableta.png?v=1731424202",
-      "original_price": 1200.0,
-      "discount_price": 1080.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-selen-100-mcg-antioksidantna-podrska-za-imunitet-i-stitnu-zlezdu",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
-      "id": "dobrobit_now-foods-selen-100-mcg-antioksidantna-podrska-za-imunitet-i-stitnu-zlezdu-250",
-      "name": "NOW Foods Selen 100 mcg – Antioksidantna Podrška za Imunitet i Štitnu Žlezdu - 250",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Selen",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-selenium-100-mcg-250-tableta.png?v=1731424202",
-      "original_price": 2200.0,
-      "discount_price": 1990.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-selen-100-mcg-antioksidantna-podrska-za-imunitet-i-stitnu-zlezdu",
-      "in_stock": false,
       "date_scraped": "2026-12-14"
     },
     {
@@ -2913,6 +2898,36 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/now-foods-melatonin-3-mg-prirodna-podrska-za-zdrav-san",
+      "in_stock": false,
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "id": "dobrobit_now-foods-selen-100-mcg-antioksidantna-podrska-za-imunitet-i-stitnu-zlezdu-100",
+      "name": "NOW Foods Selen 100 mcg – Antioksidantna Podrška za Imunitet i Štitnu Žlezdu - 100",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Selen",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-selenium-100-mcg-100-tableta.png?v=1731424202",
+      "original_price": 1200.0,
+      "discount_price": 1080.0,
+      "discount_percent": 10,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-selen-100-mcg-antioksidantna-podrska-za-imunitet-i-stitnu-zlezdu",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "id": "dobrobit_now-foods-selen-100-mcg-antioksidantna-podrska-za-imunitet-i-stitnu-zlezdu-250",
+      "name": "NOW Foods Selen 100 mcg – Antioksidantna Podrška za Imunitet i Štitnu Žlezdu - 250",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Selen",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-selenium-100-mcg-250-tableta.png?v=1731424202",
+      "original_price": 2200.0,
+      "discount_price": 1990.0,
+      "discount_percent": 10,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-selen-100-mcg-antioksidantna-podrska-za-imunitet-i-stitnu-zlezdu",
       "in_stock": false,
       "date_scraped": "2026-12-14"
     },
@@ -2992,36 +3007,6 @@
       "date_scraped": "2026-12-14"
     },
     {
-      "id": "dobrobit_now-foods-c-1000-visoka-doza-vitamina-c-za-imunitet-i-antioksidaciju-250",
-      "name": "NOW Foods C-1000 – Visoka Doza Vitamina C za Imunitet i Antioksidaciju - 250",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Vitamini",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-C-1000-250-tableta.png?v=1731239690",
-      "original_price": 3950.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-c-1000-visoka-doza-vitamina-c-za-imunitet-i-antioksidaciju-251",
-      "in_stock": false,
-      "date_scraped": "2026-12-14"
-    },
-    {
-      "id": "dobrobit_now-foods-c-1000-visoka-doza-vitamina-c-za-imunitet-i-antioksidaciju-100",
-      "name": "NOW Foods C-1000 – Visoka Doza Vitamina C za Imunitet i Antioksidaciju - 100",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Vitamini",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-C-1000-100-tableta.png?v=1731239690",
-      "original_price": 2200.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-c-1000-visoka-doza-vitamina-c-za-imunitet-i-antioksidaciju-251",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
       "id": "dobrobit_now-foods-b-50-kompleks-podrska-energiji-i-nervnom-sistemu-100",
       "name": "NOW Foods B-50 Kompleks – Podrška Energiji i Nervnom Sistemu - 100",
       "store": "Dobrobit",
@@ -3067,17 +3052,32 @@
       "date_scraped": "2026-12-14"
     },
     {
-      "id": "dobrobit_swanson-nac-n-acetil-cistein-600-mg-100-kapsula-za-jetru-i-detoksikaciju",
-      "name": "Swanson NAC, N-Acetil Cistein 600 mg, 100 Kapsula - Za Jetru i Detoksikaciju",
+      "id": "dobrobit_now-foods-c-1000-visoka-doza-vitamina-c-za-imunitet-i-antioksidaciju-250",
+      "name": "NOW Foods C-1000 – Visoka Doza Vitamina C za Imunitet i Antioksidaciju - 250",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/swanson-nac-n-acetil-cistein-600-mg.png?v=1732790314",
-      "original_price": 2990.0,
+      "category": "Vitamini",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-C-1000-250-tableta.png?v=1731239690",
+      "original_price": 3950.0,
       "discount_price": null,
       "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/swanson-nac-n-acetil-cistein-600-mg-100-kapsula-za-jetru-i-detoksikaciju",
+      "product_url": "https://dobrobit.rs/products/now-foods-c-1000-visoka-doza-vitamina-c-za-imunitet-i-antioksidaciju-251",
+      "in_stock": false,
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "id": "dobrobit_now-foods-c-1000-visoka-doza-vitamina-c-za-imunitet-i-antioksidaciju-100",
+      "name": "NOW Foods C-1000 – Visoka Doza Vitamina C za Imunitet i Antioksidaciju - 100",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Vitamini",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-C-1000-100-tableta.png?v=1731239690",
+      "original_price": 2200.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-c-1000-visoka-doza-vitamina-c-za-imunitet-i-antioksidaciju-251",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -3093,6 +3093,21 @@
       "discount_percent": 15,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/ostrovit-fat-burner-for-women-60-kapsula-sagorevac-masti-za-zene-sa-8-aktivnih-sastojaka",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "id": "dobrobit_swanson-nac-n-acetil-cistein-600-mg-100-kapsula-za-jetru-i-detoksikaciju",
+      "name": "Swanson NAC, N-Acetil Cistein 600 mg, 100 Kapsula - Za Jetru i Detoksikaciju",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/swanson-nac-n-acetil-cistein-600-mg.png?v=1732790314",
+      "original_price": 2990.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/swanson-nac-n-acetil-cistein-600-mg-100-kapsula-za-jetru-i-detoksikaciju",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -3142,6 +3157,21 @@
       "date_scraped": "2026-12-14"
     },
     {
+      "id": "dobrobit_qnt-light-digest-whey-protein-lako-svarljiv-protein-za-misice-i-oporavak",
+      "name": "QNT Light Digest Whey Protein – Lako Svarljiv Protein za Mišiće i Oporavak",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Proteini",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/qnt-whey-light-digest-500g-cokolada-pakovanje_compressed.webp?v=1742157794",
+      "original_price": 2370.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/qnt-light-digest-whey-protein-lako-svarljiv-protein-za-misice-i-oporavak",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
       "id": "dobrobit_7nutrition-vitamin-d3-2000-iu-120-kapsula-podrska-imunitetu-i-kostima",
       "name": "7Nutrition Vitamin D3 2000 IU, 120 Kapsula – Podrška Imunitetu i Kostima",
       "store": "Dobrobit",
@@ -3172,6 +3202,21 @@
       "date_scraped": "2026-12-14"
     },
     {
+      "id": "dobrobit_ostrovit-ubichinon-q10-vege-60-kapsula-prirodna-energija-i-podrska-za-zdravlje",
+      "name": "OstroVit Ubichinon Q10 VEGE 60 kapsula – Prirodna Energija i Podrška za Zdravlje",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Koenzim Q10",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-ubichinon-dobrobit.jpg?v=1741728121",
+      "original_price": 2890.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/ostrovit-ubichinon-q10-vege-60-kapsula-prirodna-energija-i-podrska-za-zdravlje",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
       "id": "dobrobit_7nutrition-omega-3-110-kapsula-podrska-srcu-i-mozgu",
       "name": "7Nutrition Omega 3, 110 Kapsula - Podrška Srcu i Mozgu",
       "store": "Dobrobit",
@@ -3187,17 +3232,17 @@
       "date_scraped": "2026-12-14"
     },
     {
-      "id": "dobrobit_ostrovit-ubichinon-q10-vege-60-kapsula-prirodna-energija-i-podrska-za-zdravlje",
-      "name": "OstroVit Ubichinon Q10 VEGE 60 kapsula – Prirodna Energija i Podrška za Zdravlje",
+      "id": "dobrobit_haya-labs-acetyl-l-karnitin-1000-mg-povecanje-energije-i-sagorevanje-masti",
+      "name": "Haya Labs Acetyl L-Karnitin 1000 mg – Povećanje energije i sagorevanje masti",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
-      "category": "Koenzim Q10",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-ubichinon-dobrobit.jpg?v=1741728121",
+      "category": "L-karnitin",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/HAYA_ACETYL-L-CARNITINE-_1000MG_100CAPS.jpg?v=1738580556",
       "original_price": 2890.0,
       "discount_price": null,
       "discount_percent": 0,
       "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/ostrovit-ubichinon-q10-vege-60-kapsula-prirodna-energija-i-podrska-za-zdravlje",
+      "product_url": "https://dobrobit.rs/products/haya-labs-acetyl-l-karnitin-1000-mg-povecanje-energije-i-sagorevanje-masti",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -3232,21 +3277,6 @@
       "date_scraped": "2026-12-14"
     },
     {
-      "id": "dobrobit_haya-labs-acetyl-l-karnitin-1000-mg-povecanje-energije-i-sagorevanje-masti",
-      "name": "Haya Labs Acetyl L-Karnitin 1000 mg – Povećanje energije i sagorevanje masti",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "L-karnitin",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/HAYA_ACETYL-L-CARNITINE-_1000MG_100CAPS.jpg?v=1738580556",
-      "original_price": 2890.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/haya-labs-acetyl-l-karnitin-1000-mg-povecanje-energije-i-sagorevanje-masti",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
       "id": "dobrobit_swanson-asvaganda-450-mg-100-kapsula-smanjuje-stres-povecava-energiju",
       "name": "Swanson Ašvaganda 450 mg, 100 kapsula – Smanjuje Stres, Povećava Energiju",
       "store": "Dobrobit",
@@ -3273,21 +3303,6 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/qnt-multivitamin-women-s-kompleks-vitamina-i-minerala-za-zene",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
-      "id": "dobrobit_qnt-light-digest-whey-protein-lako-svarljiv-protein-za-misice-i-oporavak",
-      "name": "QNT Light Digest Whey Protein – Lako Svarljiv Protein za Mišiće i Oporavak",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Proteini",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/qnt-whey-light-digest-500g-cokolada-pakovanje_compressed.webp?v=1742157794",
-      "original_price": 2370.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/qnt-light-digest-whey-protein-lako-svarljiv-protein-za-misice-i-oporavak",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -3922,6 +3937,21 @@
       "date_scraped": "2026-12-14"
     },
     {
+      "id": "dobrobit_now-foods-vitamin-d-3-1000-iu-visoka-potencija-za-zdravlje-kostiju-i-imunitet",
+      "name": "NOW Foods Vitamin D-3 1000 IU - Visoka Potencija Za Zdravlje Kostiju i Imunitet",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Akcije",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-vitamin-d-3-1000-iu.png?v=1737718745",
+      "original_price": 2000.0,
+      "discount_price": 1780.0,
+      "discount_percent": 11,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/now-foods-vitamin-d-3-1000-iu-visoka-potencija-za-zdravlje-kostiju-i-imunitet",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
       "id": "dobrobit_nutriversum-kolagen-sa-cinkom-100-kapsula-ojacajte-kozu-kosti-i-zglobove",
       "name": "Nutriversum Kolagen Sa Cinkom 100 Kapsula – Ojačajte Kožu, Kosti i Zglobove",
       "store": "Dobrobit",
@@ -4023,21 +4053,6 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/terranova-folat-kompleks-400-mg-50-kapsula-podrska-energiji-i-vitalnosti",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
-      "id": "dobrobit_now-foods-vitamin-d-3-1000-iu-visoka-potencija-za-zdravlje-kostiju-i-imunitet",
-      "name": "NOW Foods Vitamin D-3 1000 IU - Visoka Potencija Za Zdravlje Kostiju i Imunitet",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Akcije",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/now-foods-vitamin-d-3-1000-iu.png?v=1737718745",
-      "original_price": 2000.0,
-      "discount_price": 1780.0,
-      "discount_percent": 11,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/now-foods-vitamin-d-3-1000-iu-visoka-potencija-za-zdravlje-kostiju-i-imunitet",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -5392,21 +5407,6 @@
       "date_scraped": "2026-12-14"
     },
     {
-      "id": "dobrobit_nutriversum-magnezijum-citrat-vitamin-b6-podrska-misicima-i-energetskom-metabolizmu",
-      "name": "Nutriversum Magnezijum Citrat + Vitamin B6 – Podrška Mišićima i Energetskom Metabolizmu",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Magnezijum",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/nutriversum-magnezijum-citrat-vitamin-b6.jpg?v=1739177552",
-      "original_price": 1500.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/nutriversum-magnezijum-citrat-vitamin-b6-podrska-misicima-i-energetskom-metabolizmu",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
       "id": "dobrobit_maxler-max-motion-izotonicni-napitak-sa-vitaminima-i-mineralima-pomorandza-1kg",
       "name": "Maxler Max Motion – Izotonični Napitak Sa Vitaminima i Mineralima - Pomorandža / 1kg",
       "store": "Dobrobit",
@@ -5508,6 +5508,21 @@
       "discount_percent": 43,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/maxler-max-motion-izotonicni-napitak-sa-vitaminima-i-mineralima",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "id": "dobrobit_nutriversum-magnezijum-citrat-vitamin-b6-podrska-misicima-i-energetskom-metabolizmu",
+      "name": "Nutriversum Magnezijum Citrat + Vitamin B6 – Podrška Mišićima i Energetskom Metabolizmu",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Magnezijum",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/nutriversum-magnezijum-citrat-vitamin-b6.jpg?v=1739177552",
+      "original_price": 1500.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/nutriversum-magnezijum-citrat-vitamin-b6-podrska-misicima-i-energetskom-metabolizmu",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -5632,6 +5647,21 @@
       "date_scraped": "2026-12-14"
     },
     {
+      "id": "dobrobit_nutriversum-taurine-1000mg-aminokiselina-za-povecanje-snage-i-oporavak-misica",
+      "name": "Nutriversum Taurine 1000mg – Aminokiselina Za Povećanje Snage i Oporavak Mišića",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Amino kiseline",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/nutriversum-taurine-1000mg.webp?v=1739273787",
+      "original_price": 2100.0,
+      "discount_price": 1680.0,
+      "discount_percent": 20,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/nutriversum-taurine-1000mg-aminokiselina-za-povecanje-snage-i-oporavak-misica",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
       "id": "dobrobit_swanson-omega-3-riblje-ulje-s-limunom-150-gel-kapsula-zdravlje-srca-i-mozga",
       "name": "Swanson Omega-3 Riblje Ulje s Limunom, 150 Gel Kapsula - Zdravlje Srca i Mozga",
       "store": "Dobrobit",
@@ -5677,6 +5707,21 @@
       "date_scraped": "2026-12-14"
     },
     {
+      "id": "dobrobit_ostrovit-quatro-mushroom-blend-100-g-prirodna-podrska-imunitetu-i-energiji",
+      "name": "OstroVit Quatro Mushroom Blend 100 g – Prirodna Podrška Imunitetu i Energiji",
+      "store": "Dobrobit",
+      "store_url": "https://dobrobit.rs",
+      "category": "Probiotici",
+      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-quatro-mushroom-blend-vege-100-g.png?v=1734109182",
+      "original_price": 2100.0,
+      "discount_price": null,
+      "discount_percent": 0,
+      "currency": "RSD",
+      "product_url": "https://dobrobit.rs/products/ostrovit-quatro-mushroom-blend-100-g-prirodna-podrska-imunitetu-i-energiji",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
       "id": "dobrobit_solgar-hrom-pikolinat-100-mcg-za-normalnu-koncentraciju-glukoze-u-krvi",
       "name": "Solgar Hrom Pikolinat 100 mcg – Za Normalnu Koncentraciju Glukoze u Krvi",
       "store": "Dobrobit",
@@ -5688,21 +5733,6 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/solgar-hrom-pikolinat-100-mcg-za-normalnu-koncentraciju-glukoze-u-krvi",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
-      "id": "dobrobit_nutriversum-taurine-1000mg-aminokiselina-za-povecanje-snage-i-oporavak-misica",
-      "name": "Nutriversum Taurine 1000mg – Aminokiselina Za Povećanje Snage i Oporavak Mišića",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Amino kiseline",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/nutriversum-taurine-1000mg.webp?v=1739273787",
-      "original_price": 2100.0,
-      "discount_price": 1680.0,
-      "discount_percent": 20,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/nutriversum-taurine-1000mg-aminokiselina-za-povecanje-snage-i-oporavak-misica",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -5823,21 +5853,6 @@
       "discount_percent": 0,
       "currency": "RSD",
       "product_url": "https://dobrobit.rs/products/qnt-energel-25-x-55ml-energetski-gel-sumsko-voce",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
-      "id": "dobrobit_ostrovit-quatro-mushroom-blend-100-g-prirodna-podrska-imunitetu-i-energiji",
-      "name": "OstroVit Quatro Mushroom Blend 100 g – Prirodna Podrška Imunitetu i Energiji",
-      "store": "Dobrobit",
-      "store_url": "https://dobrobit.rs",
-      "category": "Probiotici",
-      "image_url": "https://cdn.shopify.com/s/files/1/0651/5402/3584/files/ostrovit-quatro-mushroom-blend-vege-100-g.png?v=1734109182",
-      "original_price": 2100.0,
-      "discount_price": null,
-      "discount_percent": 0,
-      "currency": "RSD",
-      "product_url": "https://dobrobit.rs/products/ostrovit-quatro-mushroom-blend-100-g-prirodna-podrska-imunitetu-i-energiji",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -8092,8 +8107,8 @@
       "date_scraped": "2026-12-14"
     },
     {
-      "id": "dobrobit_kaltex-probiotic-kids-probiotik-za-decu-sa-10-milijardi-zivih-kultura",
-      "name": "Kaltex Probiotic KIDS – Probiotik za Decu sa 10 Milijardi Živih Kultura",
+      "id": "dobrobit_kaltex-probiotic-kids-10-milijardi-decji-probiotik-za-varenje-i-imunitet",
+      "name": "Kaltex Probiotic KIDS 10 milijardi – dečji probiotik za varenje i imunitet",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Probiotici",
@@ -8917,6 +8932,21 @@
       "date_scraped": "2026-12-14"
     },
     {
+      "id": "exyu-fitness_tesla-iso-zero-100",
+      "name": "Tesla Iso Zero 100",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/11/tesla-iso-zero-100-5000gr.webp",
+      "original_price": 14000.0,
+      "discount_price": 11900.0,
+      "discount_percent": 15,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/proteini/tesla-iso-zero-100/",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
       "id": "exyu-fitness_ostrovit-oatswhey",
       "name": "Ostrovit Oats&Whey",
       "store": "ExYu Fitness",
@@ -9127,21 +9157,6 @@
       "date_scraped": "2026-12-14"
     },
     {
-      "id": "exyu-fitness_ostrovit-tribulus-terrestris-90-60-kapsula",
-      "name": "Ostrovit Tribulus Terrestris 90, 60 kapsula",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/50017__1_.webp",
-      "original_price": 1590.0,
-      "discount_price": 1400.0,
-      "discount_percent": 12,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/regulatori-hormona/tribulus/ostrovit-tribulus-terrestris-90-60-kapsula/",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
       "id": "exyu-fitness_naughty-boy-advanced-whey-proteinrok-627",
       "name": "Naughty Boy Advanced Whey protein(rok 6/27)",
       "store": "ExYu Fitness",
@@ -9153,6 +9168,21 @@
       "discount_percent": 6,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/suplementi/naughty-boy-advanced-whey-protein/",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "id": "exyu-fitness_ostrovit-tribulus-terrestris-90-60-kapsula",
+      "name": "Ostrovit Tribulus Terrestris 90, 60 kapsula",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/50017__1_.webp",
+      "original_price": 1590.0,
+      "discount_price": 1400.0,
+      "discount_percent": 12,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/regulatori-hormona/tribulus/ostrovit-tribulus-terrestris-90-60-kapsula/",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -9498,21 +9528,6 @@
       "discount_percent": 16,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/proteini/optimum-gold-standard-whey-protein/",
-      "in_stock": false,
-      "date_scraped": "2026-12-14"
-    },
-    {
-      "id": "exyu-fitness_tesla-iso-zero-100",
-      "name": "Tesla Iso Zero 100",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/11/tesla-iso-zero-100-5000gr.webp",
-      "original_price": 14000.0,
-      "discount_price": 11900.0,
-      "discount_percent": 15,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/proteini/tesla-iso-zero-100/",
       "in_stock": false,
       "date_scraped": "2026-12-14"
     },
@@ -9937,21 +9952,6 @@
       "date_scraped": "2026-12-14"
     },
     {
-      "id": "lama_alc-acetyl-l-carnitine-200-g",
-      "name": "ALC (Acetyl L-Carnitine) 200 g",
-      "store": "LAMA",
-      "store_url": "https://www.lama.rs",
-      "category": "Ostalo",
-      "image_url": "https://www.lama.rs/xl-slike/50166",
-      "original_price": 2890.0,
-      "discount_price": 870.0,
-      "discount_percent": 70,
-      "currency": "RSD",
-      "product_url": "https://www.lama.rs/ostrovit-alc-acetyl-l-carnitine-200g.html",
-      "in_stock": true,
-      "date_scraped": "2026-12-14"
-    },
-    {
       "id": "lama_libido-max-2-x-7-g-gel",
       "name": "Libido Max 2 x 7 g gel",
       "store": "LAMA",
@@ -10113,6 +10113,21 @@
       "discount_percent": 50,
       "currency": "RSD",
       "product_url": "https://www.lama.rs/ostrovit-collagen-marine-shot-br-coconut-peach-80ml.html",
+      "in_stock": true,
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "id": "lama_alc-acetyl-l-carnitine-200-g",
+      "name": "ALC (Acetyl L-Carnitine) 200 g",
+      "store": "LAMA",
+      "store_url": "https://www.lama.rs",
+      "category": "Ostalo",
+      "image_url": "https://www.lama.rs/xl-slike/50166",
+      "original_price": 2890.0,
+      "discount_price": 1450.0,
+      "discount_percent": 50,
+      "currency": "RSD",
+      "product_url": "https://www.lama.rs/ostrovit-alc-acetyl-l-carnitine-200g.html",
       "in_stock": true,
       "date_scraped": "2026-12-14"
     },
@@ -10984,7 +10999,7 @@
       "currency": "RSD",
       "product_url": "https://www.superior14.rs/proizvodi/proteini/biotech-power-protein-4kg-poklon/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "superior14_superior14-whey-core-5kg-poklon",
@@ -10999,7 +11014,7 @@
       "currency": "RSD",
       "product_url": "https://www.superior14.rs/proizvodi/proteini/superior14-whey-core-5kg-poklon/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "superior14_superior14-krealka-max-gratis-majica",
@@ -11014,7 +11029,7 @@
       "currency": "RSD",
       "product_url": "https://www.superior14.rs/proizvodi/kreatini/superior14-krealka-max-gratis-majica/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "superior14_ostrovit-supreme-pure-creatine-500g",
@@ -11029,7 +11044,7 @@
       "currency": "RSD",
       "product_url": "https://www.superior14.rs/proizvodi/kreatini/ostrovit-supreme-pure-creatine-500g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_domaci-kreatin-300g",
@@ -11044,7 +11059,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/domaci-kreatin-300g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_cregaatine",
@@ -11059,7 +11074,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/cregaatine/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_magnesium-glycinate-magnezijum-glicinat-90-kapsula",
@@ -11074,7 +11089,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/magnesium-glycinate-magnezijum-glicinat-90-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_lipo-6-intense-ultra-concentrate-60-kapsula",
@@ -11089,7 +11104,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/lipo-6-intense-ultra-concentrate-60-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_optimum-nutrition-creatine-powder-micronized",
@@ -11104,7 +11119,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/optimum-nutrition-creatine-powder-micronized/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_lifting-straps-figure-8",
@@ -11119,7 +11134,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/lifting-straps-figure-8/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_nocco-san-citro-330ml",
@@ -11134,7 +11149,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/nocco-san-citro-330ml/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_imun-max-90caps",
@@ -11149,7 +11164,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/imun-max-90caps/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_hmb-power-180-caps",
@@ -11164,7 +11179,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/hmb-power-180-caps/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_omega-3-triglyceride-100caps",
@@ -11179,7 +11194,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/omega-3-triglyceride-100caps/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_collagen",
@@ -11194,7 +11209,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/collagen/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_magnesium-bisglycinate-60-kapsula",
@@ -11209,7 +11224,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/magnesium-bisglycinate-60-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_l-carnitine-caps-wshape-120-kapsula",
@@ -11224,7 +11239,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/l-carnitine-caps-wshape-120-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_vitamin-d3-k2-caps-vita-120-kapsula",
@@ -11239,7 +11254,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/vitamin-d3-k2-caps-vita-120-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_ashwagandha-root-60-tableta",
@@ -11254,7 +11269,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/ashwagandha-root-60-tableta/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_enzyme-and-fibre-120-kapsula",
@@ -11269,7 +11284,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/enzyme-and-fibre-120-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_astaxanthin-forte-astaksantin-4-mg-90-kapsula",
@@ -11284,7 +11299,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/astaxanthin-forte-astaksantin-4-mg-90-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_gaba-caps750-mg-gama-aminobuterna-kiselina-60-kapsula",
@@ -11299,7 +11314,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/gaba-caps750-mg-gama-aminobuterna-kiselina-60-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_reishi-vege-60-kapsula",
@@ -11314,7 +11329,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/reishi-vege-60-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_glucosamine-msm-chondroitin-90-tableta",
@@ -11329,7 +11344,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/glucosamine-msm-chondroitin-90-tableta/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_astaxanthin5-mg-antioksidans-iz-grupe-karotenoida-30-kapsula",
@@ -11344,7 +11359,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/astaxanthin5-mg-antioksidans-iz-grupe-karotenoida-30-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_bromelain500-mg-60-kapsula",
@@ -11359,7 +11374,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/bromelain500-mg-60-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_gaba500-mg-100-kapsula",
@@ -11374,7 +11389,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/gaba500-mg-100-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_selenium100-g-helirani-selen-bez-kvasca-120-kapsula",
@@ -11389,7 +11404,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/selenium100-%c2%b5g-helirani-selen-bez-kvasca-120-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_theanine-l-teanin-neproteinska-aminokiselina-60-kapsula",
@@ -11404,7 +11419,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/theanine-l-teanin-neproteinska-aminokiselina-60-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_mass-gainer-5000-g",
@@ -11419,7 +11434,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/mass-gainer-5000-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_nocco-berruba-330-ml",
@@ -11434,7 +11449,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/nocco-berruba-330-ml/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_gainer-pro-sa-kreatinom-1000-g",
@@ -11449,7 +11464,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/gainer-pro-chocolate-sa-kreatinom-1000-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_glutamine-300g100serv",
@@ -11464,7 +11479,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/glutamine-300g-100serv/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_warcry-shredz-300g30-doza-green-candy",
@@ -11479,7 +11494,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/warcry-shredz-300g-30-doza-green-candy/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_warcry-shredz-300g30-doza-mango-breskva",
@@ -11494,7 +11509,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/warcry-shredz-300g-30-doza-mango-breskva/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_ashwagandha-ksm-66-90-kapsula-basic-supplements",
@@ -11509,7 +11524,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/ashwagandha-ksm-66-90-kapsula-basic-supplements/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_fat-burner-extreme-90-kapsula",
@@ -11524,7 +11539,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/fat-burner-extreme-90-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_garlic-ekstrakt-belog-luka-bez-mirisa-90-gelkapsula",
@@ -11539,7 +11554,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/garlic-ekstrakt-belog-luka-bez-mirisa-90-gelkapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_smartein-vegan-protein-500g-pharma-intelligence",
@@ -11554,7 +11569,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/smartein-vegan-protein-500g-pharma-intelligence/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_caretaker-map-master-amino-pattern-420-g",
@@ -11569,7 +11584,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/caretaker-m-a-p-master-amino-pattern-420-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_moonstruck-zero-ii-aka-lunatico-494-g",
@@ -11584,7 +11599,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/moonstruck-zero-ii-aka-lunatico-540-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_oneraw-glutamine-400-g",
@@ -11599,7 +11614,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/oneraw-glutamine-400-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_oneraw-kre-alkalyn-creatine-225-g",
@@ -11614,7 +11629,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/oneraw-kre-alkalyn-creatine-225-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_collagen-care-390g",
@@ -11629,7 +11644,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/collagen-care-390g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_max-motion-500-g",
@@ -11644,7 +11659,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/max-motion-500-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_max-motion-1000-g",
@@ -11659,7 +11674,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/max-motion-1000-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_zm500-180-caps",
@@ -11674,7 +11689,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/zm500-180-caps/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_magnesium-mgultra4",
@@ -11689,7 +11704,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/magnesium-mgultra4/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_proteinska-cokoladica-barebells-bounty",
@@ -11704,7 +11719,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/proteinska-cokoladica-barebells-bounty/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_sejker-nerajuci-celik-900ml-batman",
@@ -11719,7 +11734,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/sejker-nerdjajuci-celik-900ml-batman/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-neoprene-belt",
@@ -11734,7 +11749,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-neoprene-belt/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-rukavice-camo",
@@ -11749,7 +11764,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-rukavice-camo/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-rukavice-gel-grip",
@@ -11764,7 +11779,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-rukavice-gel-grip/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-rukavice-premium",
@@ -11779,7 +11794,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-rukavice-premium/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-rukavice-soft-touch",
@@ -11794,7 +11809,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-rukavice-soft-touch/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-rukavice-soft-touch-roze",
@@ -11809,7 +11824,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-rukavice-soft-touch-roze/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-weightlifting-belt-premium",
@@ -11824,7 +11839,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-weightlifting-belt-premium/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-weightlifting-power-pojas",
@@ -11839,7 +11854,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-weightlifting-power-pojas/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-aktiv-majica-belo-crna-zenska",
@@ -11854,7 +11869,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-aktiv-majica-belo-crna-zenska/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-aktiv-majica-crna-muska",
@@ -11869,7 +11884,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-aktiv-majica-crna-muska/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_protein-box-aktiv-majica",
@@ -11884,7 +11899,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/protein-box-aktiv-majica/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_protein-box-sejker-500ml",
@@ -11899,7 +11914,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/protein-box-sejker-700ml/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_protein-box-premium-sejker-900ml",
@@ -11914,7 +11929,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/protein-box-premium-sejker-700ml/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_sejker-nerajuci-celik-900ml-superman",
@@ -11929,7 +11944,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/sejker-nerdjajuci-celik-900ml-superman/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_vegan-protein-cokolada",
@@ -11944,7 +11959,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/vegan-protein-cokolada/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_skull-labs-skull-crusher-350g",
@@ -11959,7 +11974,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/skull-labs-skull-crusher-350g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_gel-krema-rm-200-ml",
@@ -11974,7 +11989,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/gel-krema-rm-200-ml/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_arginin-aakg-200gr",
@@ -11989,7 +12004,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/arginin-aakg-200gr/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_genius-nutrition-bcaa-x5-360gr",
@@ -12004,7 +12019,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/genius-nutrition-bcaa-x5-360gr/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_crea-f7-405gr",
@@ -12019,7 +12034,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/crea-f7-405gr/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_genius-nutrition-eaa-core-400gr-american-cola",
@@ -12034,7 +12049,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/genius-nutrition-eaa-core-400gr-american-cola/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_karnogen-beta-alanine-300gr",
@@ -12049,7 +12064,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/karnogen-beta-alanine-300gr/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_whey-x5-900gr",
@@ -12064,7 +12079,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/whey-x5-900gr/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_warcry-sejker-500ml-ljubicasti",
@@ -12079,7 +12094,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/warcry-sejker-500ml-ljubicasti/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_warcry-sejker-500ml-zeleni",
@@ -12094,7 +12109,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/warcry-sejker-500ml-zeleni/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_warcry-sejker-500ml-zuti",
@@ -12109,7 +12124,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/warcry-sejker-500ml-zuti/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_sejker-nerajuci-celik-900ml-supergirl",
@@ -12124,7 +12139,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/sejker-nerdjajuci-celik-900ml-supergirl/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_genius-nutrition-gluta-x5-405gr-jagoda",
@@ -12139,7 +12154,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/genius-nutrition-gluta-x5-405gr-jagoda/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-muska-polo-majica",
@@ -12154,7 +12169,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-muska-polo-majica/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_vitamin-c-500-mg-100-kapsula",
@@ -12169,7 +12184,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/vitamin-c-500-mg-100-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_purepro-whey-pro-1000-g",
@@ -12184,7 +12199,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/purepro-whey-pro-1000-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_purepro-iso-pro-1000-g",
@@ -12199,7 +12214,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/purepro-iso-pro-1000-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_nutriversum-beta-alanine-200-g",
@@ -12214,7 +12229,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/nutriversum-beta-alanine-200-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_nutriversum-creatine-monohydrate-basic",
@@ -12229,7 +12244,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/nutriversum-creatine-monohydrate-basic/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_nutriversum-citrulline-malate-200-g",
@@ -12244,7 +12259,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/nutriversum-citrulline-malate-200-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_nutriversum-l-arginine-basic-800-mg-60-kapsula",
@@ -12259,7 +12274,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/nutriversum-l-arginine-basic-800-mg-60-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_nutriversum-vegan-protein-pea-and-rice-500-g",
@@ -12274,7 +12289,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/nutriversum-vegan-protein-pea-and-rice-500-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_l-glutamine-basic-500-g",
@@ -12289,7 +12304,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/l-glutamine-basic-500-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_skull-labs-angel-dust-shot-120-ml",
@@ -12304,7 +12319,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/skull-labs-angel-dust-shot-120-ml/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_ultimate-nutrition-gaba-750mg-90kap",
@@ -12319,7 +12334,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/ultimate-nutrition-gaba-750mg-90kap/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_crea-pro-1000gr-kreatin-basic-supplements",
@@ -12334,7 +12349,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/crea-pro-1000gr-kreatin-basic-supplements/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_koenzim-q10-100mg-coenzyme-60-vegan-kapsula",
@@ -12349,7 +12364,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/koenzim-q10-100mg-coenzyme-60-vegan-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_magnezijum-bisglicinat-magnesium-bisglycinate-120-vegan-kapsula",
@@ -12364,7 +12379,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/magnezijum-bisglicinat-magnesium-bisglycinate-120-vegan-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_vitamin-d3-k2-pro-90-softgel-capsule",
@@ -12379,7 +12394,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/vitamin-d3-k2-pro-90-softgel-capsule/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_black-panther-extreme-shot-80ml",
@@ -12394,7 +12409,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/black-panther-extreme-shot-80ml/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_arginine-supreme-pure-210-g",
@@ -12409,7 +12424,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/arginine-supreme-pure-210-g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_isoactive-pomorandza-guarana-315g",
@@ -12424,7 +12439,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/isoactive-pomorandza-guarana-31-5g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_isoactive-ukus-lubenice-koren-make-315g",
@@ -12439,7 +12454,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/isoactive-ukus-lubenice-koren-make-31-5g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_isoactive-icetea-breskva-asvaganda-315g",
@@ -12454,7 +12469,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/isoactive-icetea-breskva-asvaganda-31-5g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_isoactive-grejpfrut-zensen-315g",
@@ -12469,7 +12484,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/isoactive-grejpfrut-zensen-31-5g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_isoactive-ananas-l-karnitin-315g",
@@ -12484,7 +12499,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/isoactive-ananas-l-karnitin-31-5g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_black-gorilla-ice-pump-shot-80ml",
@@ -12499,7 +12514,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/black-gorilla-ice-pump-shot-80ml/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_creatine-powder-super-500g",
@@ -12514,7 +12529,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/creatine-powder-super-500g-2/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_black-gorilla-ice-pump-preworkout-300g",
@@ -12529,7 +12544,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/black-gorilla-ice-pump-preworkout-300g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_zmp-elements-90-kapsula",
@@ -12544,7 +12559,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/zmp-elements-90-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_runbike-energy-gel-lemon-40g",
@@ -12559,7 +12574,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/runbike-energy-gel-lemon-40g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_beefmass-3000g",
@@ -12574,7 +12589,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/beefmass-3000g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_break-protein-food-900g",
@@ -12589,7 +12604,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/break-protein-food-900g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_100-whey-protein-30g",
@@ -12604,7 +12619,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/100-whey-protein-30g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_sleep-60-caps",
@@ -12619,7 +12634,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/sleep-60-caps/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_gluta-pure-300g",
@@ -12634,7 +12649,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/gluta-pure-300g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_100-pure-citruline",
@@ -12649,7 +12664,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/100-pure-citruline-2/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_extrifit-agrezz-208g",
@@ -12664,7 +12679,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/extrifit-agrezz-208g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_barbell-pad",
@@ -12679,7 +12694,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/barbell-pad/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_extrifit-enzy-7-digestive-enzymes-90-kapsula",
@@ -12694,7 +12709,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/extrifit-enzy-7-digestive-enzymes-90-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_extrifit-elastor-150caps",
@@ -12709,7 +12724,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/extrifit-elastor-150caps/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_raw-power",
@@ -12724,7 +12739,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/raw-power/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_powerlifting-belt",
@@ -12739,7 +12754,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/powerlifting-belt/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_crossfit-knee-sleeves",
@@ -12754,7 +12769,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/crossfit-knee-sleeves-2/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_rukavice-za-trening-get-power",
@@ -12769,7 +12784,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/rukavice-za-trening-get-power/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_power-system-wrist-wraps-bandazeri-za-zglobove",
@@ -12784,7 +12799,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/power-system-wrist-wraps-bandazeri-za-zglobove/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_caffe-latte-whey-protein-80-1000g",
@@ -12799,7 +12814,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/caffe-latte-whey-protein-80-1000g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_extrifit-beefmass-1500g",
@@ -12814,7 +12829,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/extrifit-beefmass-1500g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_power-system-knee-wraps-bandazeri-za-kolena",
@@ -12829,7 +12844,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/power-system-knee-wraps-bandazeri-za-kolena/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_power-system-booty-band-set",
@@ -12844,7 +12859,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/power-system-booty-band-set/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_lifting-straps-g-power-zenske-gurtne",
@@ -12859,7 +12874,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/lifting-straps-g-power-zenske-gurtne/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_40-protein-crunchy-65g",
@@ -12874,7 +12889,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/40-protein-crunchy-65g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_milkii-proteinska-cokoladica-60g",
@@ -12889,7 +12904,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/milkii-proteinska-cokoladica-60g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_barebells-peanut-caramel-55g",
@@ -12904,7 +12919,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/barebells-peanut-caramel-55g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_barebells-salty-peanut-55g",
@@ -12919,7 +12934,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/barebells-salty-peanut-55g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_barebells-white-chocolate-almond-55g",
@@ -12934,7 +12949,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/barebells-white-chocolate-almond-55g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_barebells-caramel-choco-55g",
@@ -12949,7 +12964,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/barebells-caramel-choco-55g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_naughty-boy-bullet-shaker",
@@ -12964,7 +12979,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/naughty-boy-bullet-shaker/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_skull-labs-executioner-whey-protein-2kg",
@@ -12979,7 +12994,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/skull-labs-executioner-whey-protein-2-kg/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_naughty-boy-the-drip-75-caps",
@@ -12994,7 +13009,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/naughty-boy-the-drip-75-caps/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_skull-labs-creatine-300g",
@@ -13009,7 +13024,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/skull-labs-creatine-300g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_the-fiber-digestivna-vlakna-600g-the-nutrition",
@@ -13024,7 +13039,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/the-fiber-digestivna-vlakna-600g-the-nutrition/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_skull-labs-angel-dust-270g",
@@ -13039,7 +13054,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/skull-labs-angel-dust-270g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_casein-micelarni-kazein-2000g-the-nutrition",
@@ -13054,7 +13069,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/casein-micelarni-kazein-2000g-the-nutrition/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_optimum-nutrition-gold-standard-100-whey",
@@ -13069,7 +13084,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/optimum-nutrition-gold-standard-100-whey/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_p-5-shot-60ml-psychopath-by-vaso-bakocevic",
@@ -13084,7 +13099,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/p-5-shot-60ml-psychopath-by-vaso-bakocevic/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-collagen-pro-kolagen-basic-supplements-400g",
@@ -13099,7 +13114,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-collagen-pro-kolagen-basic-supplements-400g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_yamamoto-crea-powder-kreatin-monohidrat-500grama",
@@ -13114,7 +13129,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/yamamoto-crea-powder-kreatin-monohidrat-500grama/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-digestive-pro-90-vegan-capsule",
@@ -13129,7 +13144,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-digestive-pro-90-vegan-capsule/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-essential-amino-acid-eaa-pro-300g",
@@ -13144,7 +13159,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-essential-amino-acid-eaa-pro-300g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-iso-pro-whey-2kg-basic-supplements",
@@ -13159,7 +13174,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-iso-pro-whey-2kg-basic-supplements/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-gut-balance-pro-probiotic-90-vegan-capsule",
@@ -13174,7 +13189,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-gut-balance-pro-probiotic-90-vegan-capsule/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-l-arginine-pro-400g",
@@ -13189,7 +13204,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-l-arginine-pro-400g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-magnezijum-citrate-pro-200-vegan-capsule",
@@ -13204,7 +13219,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-magnezijum-citrate-pro-200-vegan-capsule/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-l-citrulin-pro-400g",
@@ -13219,7 +13234,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-l-citrulin-pro-400g/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-nac-pro-120-kapsula",
@@ -13234,7 +13249,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-nac-pro-120-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-tribulus-pro-60-vegan-capsules",
@@ -13249,7 +13264,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-tribulus-pro-60-vegan-capsules/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_basic-supplements-zma-pro-120-kapsula",
@@ -13264,7 +13279,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/basic-supplements-zma-pro-120-kapsula/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_maximalium-l-arginine",
@@ -13279,7 +13294,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/maximalium-l-arginine/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_maximalium-taurine",
@@ -13294,7 +13309,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/maximalium-taurine/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_maximalium-citruline",
@@ -13309,7 +13324,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/maximalium-citruline/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_maximalium-genesys-protein-cokolada",
@@ -13324,7 +13339,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/maximalium-genesys-protein-cokolada/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-muski-sorc",
@@ -13339,7 +13354,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-muski-sorc/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-zenska-pamucna-majica",
@@ -13354,7 +13369,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-zenska-pamucna-majica/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-zenska-polo-majica",
@@ -13369,7 +13384,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-zenska-polo-majica/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-muska-pamucna-majica",
@@ -13384,7 +13399,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-muska-pamucna-majica/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-muska-trenerka",
@@ -13399,7 +13414,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-muska-trenerka/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-helanke-i-top",
@@ -13414,7 +13429,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-helanke-i-top/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "spartan-shop_dy-zenska-trenerka",
@@ -13429,7 +13444,7 @@
       "currency": "RSD",
       "product_url": "https://suplementi-spartanshop.rs/proizvod/dy-zenska-trenerka/",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_ultimate-nutrition-creatine-monohydrate-300g",
@@ -13444,7 +13459,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/ult_creatine_monohydrate_300g",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_x-sport-sportska-flasa-bidon",
@@ -13459,7 +13474,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/x_sport_sportska_flasa_plava",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_applied-steel-sejker",
@@ -13474,7 +13489,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/applied_steel_ejker",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_ostrovit-creatine-300g-sa-ukusom",
@@ -13489,7 +13504,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/ostrovit-creatine-300-limun",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_amix-whey-pro-fusion",
@@ -13504,7 +13519,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/amix_whey_pure_fusion",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_6pak-milky-shake-whey-700g",
@@ -13519,7 +13534,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/6pak_milky_shake_whey_700g",
       "in_stock": false,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_vitalikum-whey-protein-25kg",
@@ -13534,7 +13549,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/vitalikum_whey_protein_25kg",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_yea-protein-1kg",
@@ -13549,7 +13564,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/genomax-yea-protein",
       "in_stock": false,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_6pak-milky-shake-whey-300g",
@@ -13564,7 +13579,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/6pak_milky_shake_whey",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_yea-protein-500g",
@@ -13579,7 +13594,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/yea-protein-500g",
       "in_stock": false,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_amix-body-guard",
@@ -13594,7 +13609,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/amix-body-guard",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_amix-glutamin-bcaa",
@@ -13609,7 +13624,7 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/amix-glutamin-bcaa",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     },
     {
       "id": "x-sport_haya-glucosamine-chondroitin-msm-complex-120-caps",
@@ -13624,14 +13639,14 @@
       "currency": "RSD",
       "product_url": "https://www.xsport.rs/proizvod/haya-glucosamine-chondroitin-msm-complex-120-caps",
       "in_stock": true,
-      "date_scraped": "2026-12-14"
+      "date_scraped": "2026-12-15"
     }
   ],
   "weekly_summary": {
     "week_of": "2026-12-14",
-    "generated_at": "2026-12-14 03:00",
-    "total_products": 907,
-    "total_discounted": 351,
+    "generated_at": "2026-12-15 00:00",
+    "total_products": 908,
+    "total_discounted": 352,
     "avg_discount_percent": 18.9,
     "top_discounts": [
       {
@@ -13676,21 +13691,6 @@
         "discount_percent": 70,
         "currency": "RSD",
         "product_url": "https://www.lama.rs/ostrovit-fat-burner-i-vege-i-60kapsula.html",
-        "in_stock": true,
-        "date_scraped": "2026-12-14"
-      },
-      {
-        "id": "lama_alc-acetyl-l-carnitine-200-g",
-        "name": "ALC (Acetyl L-Carnitine) 200 g",
-        "store": "LAMA",
-        "store_url": "https://www.lama.rs",
-        "category": "Ostalo",
-        "image_url": "https://www.lama.rs/xl-slike/50166",
-        "original_price": 2890.0,
-        "discount_price": 870.0,
-        "discount_percent": 70,
-        "currency": "RSD",
-        "product_url": "https://www.lama.rs/ostrovit-alc-acetyl-l-carnitine-200g.html",
         "in_stock": true,
         "date_scraped": "2026-12-14"
       },
@@ -13890,6 +13890,21 @@
         "date_scraped": "2026-12-14"
       },
       {
+        "id": "lama_alc-acetyl-l-carnitine-200-g",
+        "name": "ALC (Acetyl L-Carnitine) 200 g",
+        "store": "LAMA",
+        "store_url": "https://www.lama.rs",
+        "category": "Ostalo",
+        "image_url": "https://www.lama.rs/xl-slike/50166",
+        "original_price": 2890.0,
+        "discount_price": 1450.0,
+        "discount_percent": 50,
+        "currency": "RSD",
+        "product_url": "https://www.lama.rs/ostrovit-alc-acetyl-l-carnitine-200g.html",
+        "in_stock": true,
+        "date_scraped": "2026-12-14"
+      },
+      {
         "id": "ogistra-nutrition_freaker-protein-bar-40-g-proteinska-cokoladica-sa-prebioticima",
         "name": "FreaKER PROTEIN BAR 40 g – Proteinska čokoladica sa prebioticima",
         "store": "Ogistra Nutrition",
@@ -13937,9 +13952,9 @@
     ],
     "by_store": {
       "FitLab": {
-        "count": 13,
+        "count": 14,
         "store_url": "https://fitlab.rs",
-        "avg_discount": 16.9
+        "avg_discount": 17.1
       },
       "TitaniumSport": {
         "count": 22,
@@ -13964,7 +13979,7 @@
       "LAMA": {
         "count": 32,
         "store_url": "https://www.lama.rs",
-        "avg_discount": 40.4
+        "avg_discount": 39.8
       },
       "Ogistra Nutrition": {
         "count": 34,
@@ -13984,7 +13999,7 @@
     },
     "by_category": {
       "Akcija": {
-        "count": 31,
+        "count": 32,
         "avg_discount": 19.4
       },
       "Preporučujemo": {
@@ -14117,7 +14132,7 @@
       },
       "Ostalo": {
         "count": 66,
-        "avg_discount": 39.7
+        "avg_discount": 39.4
       },
       "Kreatin": {
         "count": 2,
@@ -14153,9 +14168,9 @@
       "status": "warn:no_products"
     },
     "FitLab": {
-      "total": 19,
-      "with_prices": 19,
-      "with_discounts": 13,
+      "total": 20,
+      "with_prices": 20,
+      "with_discounts": 14,
       "status": "ok"
     },
     "TitaniumSport": {
