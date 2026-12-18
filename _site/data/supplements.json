@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18T11:50:14.363978",
+  "scraped_at": "2026-12-18T17:10:49.010725",
   "stores_scraped": [
     "Supplement Store",
     "GymBeam",
@@ -10487,7 +10487,7 @@
       "discount_price": 6720.0,
       "discount_percent": 25,
       "currency": "RSD",
-      "product_url": "https://www.ogistra-nutrition-shop.com/katalog/1747-4636-pro-whey-1-8kg-limited-edition-whey-protein.html#/275-ukus-creamy_double_chocolate",
+      "product_url": "https://www.ogistra-nutrition-shop.com/katalog/1747-4638-pro-whey-1-8kg-limited-edition-whey-protein.html#/248-ukus-strawberry",
       "in_stock": true,
       "date_scraped": "2026-12-18"
     },
@@ -13629,7 +13629,7 @@
   ],
   "weekly_summary": {
     "week_of": "2026-12-14",
-    "generated_at": "2026-12-18 11:50",
+    "generated_at": "2026-12-18 17:10",
     "total_products": 907,
     "total_discounted": 352,
     "avg_discount_percent": 18.7,
