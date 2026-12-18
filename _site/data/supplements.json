@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18T17:10:49.010725",
+  "scraped_at": "2026-12-18T21:28:54.904765",
   "stores_scraped": [
     "Supplement Store",
     "GymBeam",
@@ -8877,7 +8877,7 @@
       "store": "ExYu Fitness",
       "store_url": "https://www.exyu-fitness.rs",
       "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/11/5star-whey-isolate.webp",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/62059-chocolate.webp",
       "original_price": 7400.0,
       "discount_price": 6500.0,
       "discount_percent": 12,
@@ -13629,7 +13629,7 @@
   ],
   "weekly_summary": {
     "week_of": "2026-12-14",
-    "generated_at": "2026-12-18 17:10",
+    "generated_at": "2026-12-18 21:28",
     "total_products": 907,
     "total_discounted": 352,
     "avg_discount_percent": 18.7,
