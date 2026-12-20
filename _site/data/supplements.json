@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T11:27:11.210460",
+  "scraped_at": "2026-12-20T16:35:14.931735",
   "stores_scraped": [
     "Supplement Store",
     "GymBeam",
@@ -8902,6 +8902,21 @@
       "date_scraped": "2026-12-20"
     },
     {
+      "id": "exyu-fitness_naughty-boy-omega-3",
+      "name": "Naughty Boy Omega 3",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/Omega-3-90-caps_tfkh-en.webp",
+      "original_price": 2500.0,
+      "discount_price": 2300.0,
+      "discount_percent": 8,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/zdravlje/naughty-boy-omega-3/",
+      "in_stock": true,
+      "date_scraped": "2026-12-20"
+    },
+    {
       "id": "exyu-fitness_ostrovit-boron-3-mg-vege",
       "name": "Ostrovit Boron 3 mg Vege",
       "store": "ExYu Fitness",
@@ -9333,21 +9348,6 @@
       "discount_percent": 17,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/suplementi/active-pharma-d3-and-mk7-vitamin-d3-k2/",
-      "in_stock": false,
-      "date_scraped": "2026-12-20"
-    },
-    {
-      "id": "exyu-fitness_naughty-boy-omega-3",
-      "name": "Naughty Boy Omega 3",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/Omega-3-90-caps_tfkh-en.webp",
-      "original_price": 2500.0,
-      "discount_price": 2300.0,
-      "discount_percent": 8,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/zdravlje/naughty-boy-omega-3/",
       "in_stock": false,
       "date_scraped": "2026-12-20"
     },
@@ -12474,7 +12474,7 @@
   ],
   "weekly_summary": {
     "week_of": "2026-12-14",
-    "generated_at": "2026-12-20 11:27",
+    "generated_at": "2026-12-20 16:35",
     "total_products": 830,
     "total_discounted": 298,
     "avg_discount_percent": 16.1,
