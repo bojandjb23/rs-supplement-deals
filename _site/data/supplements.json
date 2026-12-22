@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T13:15:39.783890",
+  "scraped_at": "2026-12-22T22:40:37.420649",
   "stores_scraped": [
     "Supplement Store",
     "GymBeam",
@@ -922,21 +922,6 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "proteinisi_olimp-ashwagandha-600-sport-60-kapsula",
-      "name": "OLIMP ASHWAGANDHA 600 SPORT, 60 kapsula",
-      "store": "Proteini.si",
-      "store_url": "https://proteinisi.rs",
-      "category": "Asvaganda",
-      "image_url": "https://proteinisi.rs/wp-content/uploads/12194-300x300.jpg",
-      "original_price": 1990.0,
-      "discount_price": 1592.0,
-      "discount_percent": 20,
-      "currency": "RSD",
-      "product_url": "https://proteinisi.rs/proizvod/olimp-ashwagandha-600-sport-60-kapsula/",
-      "in_stock": true,
-      "date_scraped": "2026-12-22"
-    },
-    {
       "id": "proteinisi_olimp-bcaa-xplode-500g",
       "name": "OLIMP BCAA XPLODE, 500g",
       "store": "Proteini.si",
@@ -1053,21 +1038,6 @@
       "discount_percent": 20,
       "currency": "RSD",
       "product_url": "https://proteinisi.rs/proizvod/olimp-kolagen-activ-plus-80-tableta/",
-      "in_stock": true,
-      "date_scraped": "2026-12-22"
-    },
-    {
-      "id": "proteinisi_olimp-kre-alkalyn-2500-mega-caps-120-kapsula",
-      "name": "OLIMP KRE-ALKALYN 2500 MEGA CAPS, 120 kapsula",
-      "store": "Proteini.si",
-      "store_url": "https://proteinisi.rs",
-      "category": "Aminokiseline",
-      "image_url": "https://proteinisi.rs/wp-content/uploads/OLIMP-KRE-ALKALYN-CREATINE-2500-MEGA-CAPS-120-caps-300x300.webp",
-      "original_price": 7290.0,
-      "discount_price": 5832.0,
-      "discount_percent": 20,
-      "currency": "RSD",
-      "product_url": "https://proteinisi.rs/proizvod/olimp-kre-alkalyn-2500-mega-caps-120-kapsula/",
       "in_stock": true,
       "date_scraped": "2026-12-22"
     },
@@ -1267,6 +1237,21 @@
       "date_scraped": "2026-12-22"
     },
     {
+      "id": "proteinisi_olimp-ashwagandha-600-sport-60-kapsula",
+      "name": "OLIMP ASHWAGANDHA 600 SPORT, 60 kapsula",
+      "store": "Proteini.si",
+      "store_url": "https://proteinisi.rs",
+      "category": "Asvaganda",
+      "image_url": "https://proteinisi.rs/wp-content/uploads/12194-300x300.jpg",
+      "original_price": 1990.0,
+      "discount_price": 1592.0,
+      "discount_percent": 20,
+      "currency": "RSD",
+      "product_url": "https://proteinisi.rs/proizvod/olimp-ashwagandha-600-sport-60-kapsula/",
+      "in_stock": false,
+      "date_scraped": "2026-12-22"
+    },
+    {
       "id": "proteinisi_olimp-creatine-monohydrate-powder-250g",
       "name": "OLIMP CREATINE MONOHYDRATE POWDER, 250g",
       "store": "Proteini.si",
@@ -1278,6 +1263,21 @@
       "discount_percent": 20,
       "currency": "RSD",
       "product_url": "https://proteinisi.rs/proizvod/olimp-creatine-monohydrate-powder-250g/",
+      "in_stock": false,
+      "date_scraped": "2026-12-22"
+    },
+    {
+      "id": "proteinisi_olimp-kre-alkalyn-2500-mega-caps-120-kapsula",
+      "name": "OLIMP KRE-ALKALYN 2500 MEGA CAPS, 120 kapsula",
+      "store": "Proteini.si",
+      "store_url": "https://proteinisi.rs",
+      "category": "Aminokiseline",
+      "image_url": "https://proteinisi.rs/wp-content/uploads/OLIMP-KRE-ALKALYN-CREATINE-2500-MEGA-CAPS-120-caps-300x300.webp",
+      "original_price": 7290.0,
+      "discount_price": 5832.0,
+      "discount_percent": 20,
+      "currency": "RSD",
+      "product_url": "https://proteinisi.rs/proizvod/olimp-kre-alkalyn-2500-mega-caps-120-kapsula/",
       "in_stock": false,
       "date_scraped": "2026-12-22"
     },
@@ -3593,7 +3593,7 @@
     },
     {
       "id": "dobrobit_swanson-inozitol-650-mg-100-kapsula-podrska-nervima-i-mentalnom-zdravlju",
-      "name": "Swanson Inozitol 650 mg, 100 Kapsula - Podrška Nervima i Mentalnom Zdravlju",
+      "name": "Swanson Inozitol 650 mg, 100 Kapsula – Podrška Nervima i Mentalnom Zdravlju",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -3773,7 +3773,7 @@
     },
     {
       "id": "dobrobit_terranova-cink-15-mg-kompleks-50-kapsula-imunitet-i-zdravlje-koze",
-      "name": "Terranova Cink 15 mg Kompleks, 50 Kapsula - Imunitet i Zdravlje Kože",
+      "name": "Terranova Cink 15 mg Kompleks, 50 Kapsula – Imunitet i Zdravlje Kože",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Cink",
@@ -3983,7 +3983,7 @@
     },
     {
       "id": "dobrobit_nutriversum-kolagen-sa-cinkom-100-kapsula-ojacajte-kozu-kosti-i-zglobove",
-      "name": "Nutriversum Kolagen Sa Cinkom 100 Kapsula – Ojačajte Kožu, Kosti i Zglobove",
+      "name": "Nutriversum Kolagen sa Cinkom, 100 Kapsula – Ojačajte Kožu, Kosti i Zglobove",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Kolagen",
@@ -4102,8 +4102,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_haya-labs-curcuminturmeric-extract-500mg-za-podrsku-zglobovima-imunitetu-i-varenju",
-      "name": "Haya Labs Curcumin/Turmeric Extract 500mg – Za podršku zglobovima, imunitetu i varenju",
+      "id": "dobrobit_haya-labs-curcuminturmeric-extract-500-mg-60-kapsula-zglobovi-i-varenje",
+      "name": "Haya Labs Curcumin/Turmeric Extract 500 mg, 60 Kapsula – Zglobovi i Varenje",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Kurkumin",
@@ -4223,7 +4223,7 @@
     },
     {
       "id": "dobrobit_ostrovit-fat-burner-60-kapsula-prirodna-podrska-za-sagorevanje-masti",
-      "name": "OstroVit Fat Burner 60 Kapsula – Prirodna Podrška za Sagorevanje Masti",
+      "name": "OstroVit Fat Burner, 60 Kapsula – Prirodna Podrška za Sagorevanje Masti",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -4747,8 +4747,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_haya-labs-l-tyrosine-500mg-fokus-energija-i-mentalna-podrska",
-      "name": "Haya Labs L-Tyrosine 500mg – Fokus, energija i mentalna podrška",
+      "id": "dobrobit_haya-labs-l-tyrosine-500-mg-100-kapsula-fokus-energija-i-raspolozenje",
+      "name": "Haya Labs L-Tyrosine 500 mg, 100 Kapsula – Fokus, Energija i Raspoloženje",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Amino kiseline",
@@ -4867,8 +4867,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_haya-labs-valerian-250mg-prirodni-sedativ-za-san-i-opustanje",
-      "name": "Haya Labs Valerian 250mg – Prirodni Sedativ za San i Opuštanje",
+      "id": "dobrobit_haya-labs-valerian-250-mg-60-kapsula-valerijana-za-san-i-opustanje",
+      "name": "Haya Labs Valerian 250 mg, 60 Kapsula – Valerijana za San i Opuštanje",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -4927,8 +4927,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_haya-labs-ashwagandha-450mg-energija-imunitet-i-fokus",
-      "name": "Haya Labs Ashwagandha 450mg – Energija, Imunitet i Fokus",
+      "id": "dobrobit_haya-labs-ashwagandha-450-mg-90-kapsula-energija-imunitet-i-fokus",
+      "name": "Haya Labs Ashwagandha 450 mg, 90 Kapsula – Energija, Imunitet i Fokus",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Ašvaganda",
@@ -5077,8 +5077,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_basic-supplements-bcaa-pro-811-napredna-formula-za-misicni-oporavak-i-rast",
-      "name": "Basic Supplements BCAA PRO 8:1:1 – Napredna Formula za Mišićni Oporavak i Rast",
+      "id": "dobrobit_basic-supplements-bcaa-pro-811-300-g-formula-za-misicni-oporavak-i-rast",
+      "name": "Basic Supplements BCAA PRO 8:1:1, 300 g – Formula za Mišićni Oporavak i Rast",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Amino kiseline",
@@ -5317,8 +5317,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_haya-labs-chelated-selenium-100mcg-podrska-imunitetu-i-zdravlje-zglobova",
-      "name": "Haya Labs Chelated Selenium 100mcg – Podrška Imunitetu i Zdravlje Zglobova",
+      "id": "dobrobit_haya-labs-chelated-selenium-100-mcg-120-kapsula-selen-za-imunitet-i-zglobove",
+      "name": "Haya Labs Chelated Selenium 100 mcg, 120 Kapsula – Selen za Imunitet i Zglobove",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Selen",
@@ -5692,8 +5692,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_yamamoto-nutrition-vitamin-c-1000mg-90-tableta-podrska-imunitetu-i-energiji",
-      "name": "Yamamoto Nutrition Vitamin C 1000mg, 90 Tableta – Podrška Imunitetu i Energiji",
+      "id": "dobrobit_yamamoto-nutrition-vitamin-c-1000-mg-90-tableta-podrska-imunitetu-i-energiji",
+      "name": "Yamamoto Nutrition Vitamin C 1000 mg, 90 Tableta – Podrška Imunitetu i Energiji",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -6292,8 +6292,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_haya-labs-magnesium-citrate-200mg-podrska-kostima-i-energiji",
-      "name": "Haya Labs Magnesium Citrate 200mg – Podrška kostima i energiji",
+      "id": "dobrobit_haya-labs-magnesium-citrate-200-mg-100-tableta-kosti-misici-i-energija",
+      "name": "Haya Labs Magnesium Citrate 200 mg, 100 Tableta – Kosti, Mišići i Energija",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Magnezijum",
@@ -6322,8 +6322,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_the-nutrition-beta-alanin-500-g-podrska-snazi-i-izdrzljivosti",
-      "name": "The Nutrition Beta Alanin 500 g – Podrška Snazi i Izdržljivosti",
+      "id": "dobrobit_the-nutrition-beta-alanin-500-g-125-doza-snaga-izdrzljivost-i-manje-umora",
+      "name": "The Nutrition Beta Alanin 500 g, 125 Doza – Snaga, Izdržljivost i Manje Umora",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Amino kiseline",
@@ -6592,8 +6592,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_ostrovit-arginin-210g-za-energiju-i-performanse",
-      "name": "OstroVit Arginin 210g – Za Energiju i Performanse",
+      "id": "dobrobit_ostrovit-arginin-3000-mg-210-g-za-energiju-i-performanse",
+      "name": "OstroVit Arginin 3000 mg, 210 g – Za Energiju i Performanse",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Amino kiseline",
@@ -6862,8 +6862,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_haya-labs-l-phenylalanine-500mg-100-kapsula-fokus-apetit-i-nervni-sistem",
-      "name": "Haya Labs L-Phenylalanine 500mg 100 kapsula – Fokus, Apetit i Nervni Sistem",
+      "id": "dobrobit_haya-labs-l-phenylalanine-500-mg-100-kapsula-fokus-apetit-i-nervni-sistem",
+      "name": "Haya Labs L-Phenylalanine 500 mg, 100 Kapsula – Fokus, Apetit i Nervni Sistem",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Mršavljenje",
@@ -6907,8 +6907,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_qnt-bcaa-8500-esencijalne-aminokiseline-za-misicni-oporavak",
-      "name": "QNT BCAA 8500 – Esencijalne Aminokiseline za Mišićni Oporavak",
+      "id": "dobrobit_qnt-bcaa-8500-350-g-esencijalne-aminokiseline-za-misicni-oporavak",
+      "name": "QNT BCAA 8500, 350 g – Esencijalne Aminokiseline za Mišićni Oporavak",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Amino kiseline",
@@ -7012,8 +7012,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_yamamoto-nutrition-essential-amino-powder-300g-esencijalne-aminokiseline",
-      "name": "Yamamoto Nutrition Essential AMINO Powder 300g – Esencijalne Aminokiseline",
+      "id": "dobrobit_yamamoto-nutrition-essential-amino-powder-300-g-esencijalne-aminokiseline",
+      "name": "Yamamoto Nutrition Essential AMINO Powder, 300 g – Esencijalne Aminokiseline",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Amino kiseline",
@@ -7147,8 +7147,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_haya-labs-high-potency-co-q10-100mg-energija-koza-i-imunitet",
-      "name": "Haya Labs High Potency Co-Q10 100mg – Energija, Koža i Imunitet",
+      "id": "dobrobit_haya-labs-high-potency-co-q10-100-mg-60-kapsula-energija-koza-i-imunitet",
+      "name": "Haya Labs High Potency Co-Q10 100 mg, 60 Kapsula – Energija, Koža i Imunitet",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Koenzim Q10",
@@ -7177,8 +7177,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_salvit-kalcijum-magnezijum-cink-za-zdrave-kosti-misice-i-nervni-sistem",
-      "name": "Salvit Kalcijum Magnezijum Cink – Za Zdrave Kosti, Mišiće i Nervni Sistem",
+      "id": "dobrobit_salvit-kalcijum-magnezijum-cink-60-tableta-zdrave-kosti-misici-i-nervi",
+      "name": "Salvit Kalcijum Magnezijum Cink, 60 Tableta – Zdrave Kosti, Mišići i Nervi",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Kompleksi minerala",
@@ -7297,8 +7297,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_terranova-green-ph-alkalni-super-blend-prah-40g-za-ph-ravnotezu-i-vitalnost",
-      "name": "Terranova Green pH Alkalni Super-Blend Prah 40g - Za pH Ravnotežu i Vitalnost",
+      "id": "dobrobit_terranova-green-ph-alkalni-super-blend-prah-40-g-ph-ravnoteza-i-vitalnost",
+      "name": "Terranova Green pH Alkalni Super-Blend Prah, 40 g – pH Ravnoteža i Vitalnost",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -7312,8 +7312,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_haya-labs-cordyceps-500mg-za-povecanje-energije-imuniteta-i-sportske-performanse",
-      "name": "Haya Labs Cordyceps 500mg – Za povećanje energije, imuniteta i sportske performanse",
+      "id": "dobrobit_haya-labs-cordyceps-500-mg-60-kapsula-energija-imunitet-i-performanse",
+      "name": "Haya Labs Cordyceps 500 mg, 60 Kapsula – Energija, Imunitet i Performanse",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -7447,8 +7447,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_kaltex-s-boulardii-efikasna-zastita-od-dijareje-i-obnova-crevne-sluzokoze",
-      "name": "Kaltex S. BOULARDII: Efikasna Zaštita od Dijareje i Obnova Crevne Sluzokože",
+      "id": "dobrobit_kaltex-s-boulardii-prebiotic-10-kapsula-zastita-od-dijareje-i-zdrava-creva",
+      "name": "Kaltex S. Boulardii + Prebiotic, 10 Kapsula – Zaštita od Dijareje i Zdrava Creva",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Probiotici",
@@ -7478,7 +7478,7 @@
     },
     {
       "id": "dobrobit_terranova-sinergija-za-vid-50-kapsula-prirodna-zastita-za-oci-i-vid",
-      "name": "Terranova Sinergija Za Vid, 50 Kapsula – Prirodna Zaštita Za Oči i Vid",
+      "name": "Terranova Sinergija za Vid, 50 Kapsula – Prirodna Zaštita za Oči i Vid",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Kompleksi minerala",
@@ -7657,8 +7657,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_ostrovit-chaga-60-kapsula-imunitet-i-antioksidativna-podrska",
-      "name": "OstroVit Chaga 60 Kapsula – Imunitet i Antioksidativna Podrška",
+      "id": "dobrobit_ostrovit-chaga-600-mg-60-kapsula-imunitet-i-antioksidativna-podrska",
+      "name": "OstroVit Chaga 600 mg, 60 Kapsula – Imunitet i Antioksidativna Podrška",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -7672,8 +7672,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_applied-nutrition-beta-alanine-1500mg-povecaj-izdrzljivost-i-snagu",
-      "name": "Applied Nutrition Beta Alanine 1500mg - Povećaj Izdržljivost i Snagu",
+      "id": "dobrobit_applied-nutrition-beta-alanine-1500-120-kapsula-veca-izdrzljivost-i-snaga",
+      "name": "Applied Nutrition Beta Alanine 1500, 120 Kapsula – Veća Izdržljivost i Snaga",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -7687,8 +7687,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_ostrovit-bcaa-2011-400-g-creamy-strawberry-aminokiseline-za-regeneraciju-i-energiju",
-      "name": "OstroVit BCAA 20:1:1 400 g Creamy Strawberry – Aminokiseline za regeneraciju i energiju",
+      "id": "dobrobit_ostrovit-bcaa-2011-creamy-strawberry-400-g-regeneracija-i-energija-misica",
+      "name": "OstroVit BCAA 20:1:1 Creamy Strawberry, 400 g – Regeneracija i Energija Mišića",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Amino kiseline",
@@ -7702,8 +7702,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_haya-labs-milk-thistle-100mg-zdravlje-jetre-zucne-besike-i-koze",
-      "name": "Haya Labs Milk Thistle 100mg – Zdravlje Jetre, Žučne Bešike i Kože",
+      "id": "dobrobit_haya-labs-milk-thistle-100-mg-60-kapsula-zdravlje-jetre-zucne-besike-i-koze",
+      "name": "Haya Labs Milk Thistle 100 mg, 60 Kapsula – Zdravlje Jetre, Žučne Bešike i Kože",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -7882,8 +7882,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_terranova-beta-karoten-50-kapsula-prirodna-zastita-za-oci-i-kozu",
-      "name": "Terranova Beta Karoten, 50 Kapsula – Prirodna Zaštita Za Oči i Kožu",
+      "id": "dobrobit_terranova-beta-karoten-7-mg-50-kapsula-prirodna-zastita-za-oci-i-kozu",
+      "name": "Terranova Beta Karoten 7 mg, 50 Kapsula – Prirodna Zaštita za Oči i Kožu",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -7898,7 +7898,7 @@
     },
     {
       "id": "dobrobit_terranova-magnezijum-kalcijum-kompleks-21-50-kapsula-podrska-kostima",
-      "name": "Terranova Magnezijum Kalcijum Kompleks (2:1), 50 Kapsula - Podrška Kostima",
+      "name": "Terranova Magnezijum Kalcijum Kompleks 2:1, 50 Kapsula – Podrška Kostima",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Magnezijum",
@@ -7927,8 +7927,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_nutriversum-iron-liposomal-15-mg-efikasna-apsorpcija-gvoza",
-      "name": "Nutriversum Iron Liposomal 15 mg – Efikasna Apsorpcija Gvožđa",
+      "id": "dobrobit_nutriversum-iron-liposomal-15-mg-30-tableta-efikasna-apsorpcija-gvoza",
+      "name": "Nutriversum Iron Liposomal 15 mg, 30 Tableta – Efikasna Apsorpcija Gvožđa",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Gvožđe",
@@ -7987,8 +7987,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_ostrovit-matcha-green-tea-powder-cist-matcha-prah-za-energiju-fokus-i-antioksidansnu-zastitu",
-      "name": "OstroVit Matcha Green Tea Powder – Čist Matcha Prah Za Energiju, Fokus i Antioksidansnu Zaštitu",
+      "id": "dobrobit_ostrovit-matcha-green-tea-powder-100-g-cist-matcha-prah-za-energiju-i-fokus",
+      "name": "OstroVit Matcha Green Tea Powder, 100 g – Čist Matcha Prah za Energiju i Fokus",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -8017,8 +8017,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_nutriversum-vitamin-d3-chews-ukusne-tablete-za-zdravlje-kostiju-i-imunitet",
-      "name": "Nutriversum Vitamin D3 Chews – Ukusne Tablete za Zdravlje Kostiju i Imunitet",
+      "id": "dobrobit_nutriversum-vitamin-d3-chews-2000-iu-60-zvakacih-tableta-kosti-i-imunitet",
+      "name": "Nutriversum Vitamin D3 Chews 2000 IU, 60 Žvakaćih Tableta – Kosti i Imunitet",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Vitamini",
@@ -8032,8 +8032,8 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "dobrobit_6pak-caffeine-200mg-prirodna-energija-i-fokus-u-jednoj-tableti",
-      "name": "6PAK Caffeine 200mg – Prirodna energija i fokus u jednoj tableti",
+      "id": "dobrobit_6pak-caffeine-200-mg-90-tableta-prirodna-energija-i-fokus",
+      "name": "6PAK Caffeine 200 mg, 90 Tableta – Prirodna Energija i Fokus",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Akcije",
@@ -8078,7 +8078,7 @@
     },
     {
       "id": "dobrobit_solgar-ulje-nocurka-500-mg-30-kapsula-prirodna-podrska-za-zdravlje-koze",
-      "name": "Solgar Ulje Noćurka 500 mg, 30 Kapsula - Prirodna Podrška Za Zdravlje Kože",
+      "name": "Solgar Ulje Noćurka 500 mg, 30 Kapsula – Prirodna Podrška za Zdravlje Kože",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Omega masne kiseline",
@@ -8123,7 +8123,7 @@
     },
     {
       "id": "dobrobit_haya-labs-100-cal-mag-citrate-90-tableta-zdravlje-zglobova-i-kostiju",
-      "name": "Haya Labs 100% Cal-Mag Citrate 90 tableta – Zdravlje Zglobova i Kostiju",
+      "name": "Haya Labs 100% Cal-Mag Citrate, 90 Tableta – Zdravlje Zglobova i Kostiju",
       "store": "Dobrobit",
       "store_url": "https://dobrobit.rs",
       "category": "Kalcijum",
@@ -9532,21 +9532,6 @@
       "date_scraped": "2026-12-22"
     },
     {
-      "id": "exyu-fitness_ostrovit-boron-3-mg-vege",
-      "name": "Ostrovit Boron 3 mg Vege",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/ostrovit-boron.webp",
-      "original_price": 1490.0,
-      "discount_price": 1340.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/tvoji-ciljevi/suplementi-za-bolje-zdravlje/ostrovit-boron-3-mg-vege/",
-      "in_stock": true,
-      "date_scraped": "2026-12-22"
-    },
-    {
       "id": "exyu-fitness_naughty-boy-omega-3",
       "name": "Naughty Boy Omega 3",
       "store": "ExYu Fitness",
@@ -9558,6 +9543,21 @@
       "discount_percent": 8,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/zdravlje/naughty-boy-omega-3/",
+      "in_stock": true,
+      "date_scraped": "2026-12-22"
+    },
+    {
+      "id": "exyu-fitness_ostrovit-boron-3-mg-vege",
+      "name": "Ostrovit Boron 3 mg Vege",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/ostrovit-boron.webp",
+      "original_price": 1490.0,
+      "discount_price": 1340.0,
+      "discount_percent": 10,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/tvoji-ciljevi/suplementi-za-bolje-zdravlje/ostrovit-boron-3-mg-vege/",
       "in_stock": true,
       "date_scraped": "2026-12-22"
     },
@@ -13734,7 +13734,7 @@
   ],
   "weekly_summary": {
     "week_of": "2026-12-21",
-    "generated_at": "2026-12-22 13:15",
+    "generated_at": "2026-12-22 22:40",
     "total_products": 914,
     "total_discounted": 359,
     "avg_discount_percent": 18.7,
@@ -14104,10 +14104,6 @@
         "count": 3,
         "avg_discount": 16.7
       },
-      "Asvaganda": {
-        "count": 1,
-        "avg_discount": 20.0
-      },
       "Energija": {
         "count": 1,
         "avg_discount": 20.0
@@ -14115,10 +14111,6 @@
       "Kolagen": {
         "count": 4,
         "avg_discount": 13.8
-      },
-      "Aminokiseline": {
-        "count": 1,
-        "avg_discount": 20.0
       },
       "Biljni Ekstrakti": {
         "count": 1,
@@ -14130,6 +14122,14 @@
       },
       "Kompleksi": {
         "count": 2,
+        "avg_discount": 20.0
+      },
+      "Asvaganda": {
+        "count": 1,
+        "avg_discount": 20.0
+      },
+      "Aminokiseline": {
+        "count": 1,
         "avg_discount": 20.0
       },
       "Vitamini": {
