@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-27T12:26:37.376885",
+  "scraped_at": "2026-12-27T21:45:11.133077",
   "stores_scraped": [
     "Supplement Store",
     "GymBeam",
@@ -9307,21 +9307,6 @@
       "date_scraped": "2026-12-27"
     },
     {
-      "id": "exyu-fitness_extrifit-v52-vita-forte-complex-60tabrok127",
-      "name": "Extrifit V52 Vita Forte Complex 60tab(rok1/27)",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/11/extrifit-v52.webp",
-      "original_price": 2950.0,
-      "discount_price": 2360.0,
-      "discount_percent": 20,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/zdravlje/vitamini/extrifit-v52-vita-forte-complex-60tab/",
-      "in_stock": true,
-      "date_scraped": "2026-12-27"
-    },
-    {
       "id": "exyu-fitness_nutriversum-magnesium-bisglycinate",
       "name": "Nutriversum Magnesium Bisglycinate",
       "store": "ExYu Fitness",
@@ -9783,6 +9768,21 @@
       "discount_percent": 8,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/aminokiseline/maxler-amino-magic-fuel-1000ml/",
+      "in_stock": false,
+      "date_scraped": "2026-12-27"
+    },
+    {
+      "id": "exyu-fitness_extrifit-v52-vita-forte-complex-60tabrok127",
+      "name": "Extrifit V52 Vita Forte Complex 60tab(rok1/27)",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/11/extrifit-v52.webp",
+      "original_price": 2950.0,
+      "discount_price": 2360.0,
+      "discount_percent": 20,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/zdravlje/vitamini/extrifit-v52-vita-forte-complex-60tab/",
       "in_stock": false,
       "date_scraped": "2026-12-27"
     },
@@ -13689,7 +13689,7 @@
   ],
   "weekly_summary": {
     "week_of": "2026-12-21",
-    "generated_at": "2026-12-27 12:26",
+    "generated_at": "2026-12-27 21:45",
     "total_products": 911,
     "total_discounted": 356,
     "avg_discount_percent": 18.4,
