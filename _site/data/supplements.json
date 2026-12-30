@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T04:21:00.272441",
+  "scraped_at": "2026-12-30T13:30:08.819791",
   "stores_scraped": [
     "Supplement Store",
     "GymBeam",
@@ -19,7 +19,7 @@
   ],
   "stores_failed": [],
   "total_products": 849,
-  "total_discounted": 298,
+  "total_discounted": 299,
   "products": [
     {
       "id": "fitlab_whey-critical-2kg-creatine-250g-applied-nutritiontm",
@@ -9082,21 +9082,6 @@
       "date_scraped": "2026-12-30"
     },
     {
-      "id": "exyu-fitness_ostrovit-boron-3-mg-vege",
-      "name": "Ostrovit Boron 3 mg Vege",
-      "store": "ExYu Fitness",
-      "store_url": "https://www.exyu-fitness.rs",
-      "category": "Rasprodaja",
-      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/ostrovit-boron.webp",
-      "original_price": 1490.0,
-      "discount_price": 1340.0,
-      "discount_percent": 10,
-      "currency": "RSD",
-      "product_url": "https://www.exyu-fitness.rs/tvoji-ciljevi/suplementi-za-bolje-zdravlje/ostrovit-boron-3-mg-vege/",
-      "in_stock": true,
-      "date_scraped": "2026-12-30"
-    },
-    {
       "id": "exyu-fitness_naughty-boy-omega-3",
       "name": "Naughty Boy Omega 3",
       "store": "ExYu Fitness",
@@ -9108,6 +9093,21 @@
       "discount_percent": 8,
       "currency": "RSD",
       "product_url": "https://www.exyu-fitness.rs/zdravlje/naughty-boy-omega-3/",
+      "in_stock": true,
+      "date_scraped": "2026-12-30"
+    },
+    {
+      "id": "exyu-fitness_ostrovit-boron-3-mg-vege",
+      "name": "Ostrovit Boron 3 mg Vege",
+      "store": "ExYu Fitness",
+      "store_url": "https://www.exyu-fitness.rs",
+      "category": "Rasprodaja",
+      "image_url": "https://www.exyu-fitness.rs/images/thumbnails/225/225/detailed/12/ostrovit-boron.webp",
+      "original_price": 1490.0,
+      "discount_price": 1340.0,
+      "discount_percent": 10,
+      "currency": "RSD",
+      "product_url": "https://www.exyu-fitness.rs/tvoji-ciljevi/suplementi-za-bolje-zdravlje/ostrovit-boron-3-mg-vege/",
       "in_stock": true,
       "date_scraped": "2026-12-30"
     },
@@ -9719,8 +9719,8 @@
       "category": "Ostalo",
       "image_url": "https://www.ogistra-nutrition-shop.com/5081-home_default/basic-core-shorts-sorc-za-trening.jpg",
       "original_price": 1990.0,
-      "discount_price": null,
-      "discount_percent": 0,
+      "discount_price": 1691.5,
+      "discount_percent": 15,
       "currency": "RSD",
       "product_url": "https://www.ogistra-nutrition-shop.com/katalog/1731-4603-basic-core-shorts-sorc-za-trening.html#/2-velicina-m/11-boja-crna",
       "in_stock": true,
@@ -12759,9 +12759,9 @@
   ],
   "weekly_summary": {
     "week_of": "2026-12-28",
-    "generated_at": "2026-12-30 04:21",
+    "generated_at": "2026-12-30 13:30",
     "total_products": 849,
-    "total_discounted": 298,
+    "total_discounted": 299,
     "avg_discount_percent": 16.4,
     "top_discounts": [
       {
@@ -13092,9 +13092,9 @@
         "avg_discount": 15.4
       },
       "Ogistra Nutrition": {
-        "count": 33,
+        "count": 34,
         "store_url": "https://www.ogistra-nutrition-shop.com",
-        "avg_discount": 38.9
+        "avg_discount": 38.2
       },
       "Spartan Shop": {
         "count": 5,
@@ -13217,8 +13217,8 @@
         "avg_discount": 15.4
       },
       "Ostalo": {
-        "count": 33,
-        "avg_discount": 38.9
+        "count": 34,
+        "avg_discount": 38.2
       },
       "Kreatin": {
         "count": 2,
@@ -13302,7 +13302,7 @@
     "Ogistra Nutrition": {
       "total": 34,
       "with_prices": 34,
-      "with_discounts": 33,
+      "with_discounts": 34,
       "status": "ok"
     },
     "SuperProtein": {
